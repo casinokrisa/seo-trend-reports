@@ -1,4 +1,4 @@
-# Reddit SEO Trend Report - 2026-11-28
+# Reddit SEO Trend Report - 2026-11-29
 
 ## Today's Trending Posts
 
@@ -24,9 +24,6 @@ Window: last 36 hours. Reddit is enriched with score/comments (best-effort).
 | [Bing AI Mode Ads Blending More With Organic Results](https://www.seroundtable.com/bing-ai-mode-ads-differentiate-42625.html) | Search Engine Roundtable | 170 | AI Search | 2026-11-27 12:51 UTC |
 | [Google AI Mode Image Results Ask A Follow Up Button](https://www.seroundtable.com/google-ai-mode-images-ask-a-follow-up-42622.html) | Search Engine Roundtable | 170 | AI Search | 2026-11-27 12:41 UTC |
 | [Google AI Mode Gains Multiple Image Uploads](https://www.seroundtable.com/google-ai-mode-multiple-images-42620.html) | Search Engine Roundtable | 170 | AI Search | 2026-11-27 12:31 UTC |
-| [Google Ads Search Insights Tool](https://www.seroundtable.com/google-ads-search-insights-42626.html) | Search Engine Roundtable | 170 | General | 2026-11-27 12:21 UTC |
-| [Google Merchant Center Ads Opportunities With New Features?](https://www.seroundtable.com/google-merchant-center-ads-opportunities-42621.html) | Search Engine Roundtable | 170 | General | 2026-11-27 12:11 UTC |
-| [Copilot Has Ads From Microsoft Advertising](https://www.seroundtable.com/microsoft-advertising-ads-in-copilot-42629.html) | Search Engine Roundtable | 170 | AI Search | 2026-11-27 12:05 UTC |
 | [16 best competitor analysis tools for 2027 (compared)](https://www.semrush.com/blog/competitor-analysis-tools/) | Semrush Blog | 110 | AI Search | 2026-11-27 15:14 UTC |
 
 ## Notes for manual writing
