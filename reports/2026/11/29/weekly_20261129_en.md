@@ -12,6 +12,7 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
+| [Google Search Ranking Volatility - The Calm Before The Storm](https://www.seroundtable.com/google-search-ranking-volatility-calm-before-the-storm-42638.html) | Search Engine Roundtable | 210 | Links | 2026-11-29 13:59 UTC |
 | [Added an FAQ to the back button hijacking spam policy](https://developers.google.com/search/updates) | Google Search Central (docs updates) | 185 | Migration | 2026-11-23 00:00 UTC |
 | [Google On When To Fix 404 Errors &amp; Updates 404 &amp; Sitemaps Docs](https://www.seroundtable.com/google-404-and-sitemaps-docs-42634.html) | Search Engine Roundtable | 170 | Local SEO | 2026-11-27 17:12 UTC |
 | [Daily Search Forum Recap: November 27, 2026](https://www.seroundtable.com/recap-11-27-2026-42630.html) | Search Engine Roundtable | 170 | AI Search | 2026-11-27 15:00 UTC |
@@ -27,12 +28,11 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 | [ChatGPT Ads New Call-To-Actions, Business Agents Beyond US, More Audience Metrics &amp; More](https://www.seroundtable.com/chatgpt-ads-updates-42623.html) | Search Engine Roundtable | 155 | AI Search | 2026-11-25 22:40 UTC |
 | [Daily Search Forum Recap: November 25, 2026](https://www.seroundtable.com/recap-11-25-2026-42619.html) | Search Engine Roundtable | 155 | AI Search | 2026-11-25 15:00 UTC |
 | [Google Ads Encourages Dynamically Scoring Conversion Values Hack](https://www.seroundtable.com/google-ads-dynamically-scoring-conversion-values-42609.html) | Search Engine Roundtable | 155 | AI Search | 2026-11-25 12:51 UTC |
-| [Bing Image Search Ask Visual Search Button](https://www.seroundtable.com/bing-search-ask-visual-search-image-button-42590.html) | Search Engine Roundtable | 155 | General | 2026-11-25 12:41 UTC |
 | [16 best competitor analysis tools for 2027 (compared)](https://www.semrush.com/blog/competitor-analysis-tools/) | Semrush Blog | 110 | AI Search | 2026-11-27 15:14 UTC |
-| [The marketing funnel: what it is and how to build one](https://www.semrush.com/blog/marketing-funnel/) | Semrush Blog | 110 | Migration | 2026-11-26 15:08 UTC |
 | [AI Overviews Cut CTR by −24.4% in France (3 Month Update)](https://ahrefs.com/blog/ai-overviews-ctr-france/) | Ahrefs Blog | 105 | GSC | 2026-11-26 11:04 UTC |
 | [AI Sentiment Analysis for Brands: How to Track and Improve What AI Says About You](https://ahrefs.com/blog/ai-sentiment-analysis/) | Ahrefs Blog | 105 | AI Search | 2026-11-25 08:18 UTC |
 | [How Does Google Get Its Information? 7 Ways (2026)](https://ahrefs.com/blog/how-google-gets-information/) | Ahrefs Blog | 105 | AI Search | 2026-11-24 14:28 UTC |
+| [The marketing funnel: what it is and how to build one](https://www.semrush.com/blog/marketing-funnel/) | Semrush Blog | 95 | Migration | 2026-11-26 15:08 UTC |
 | [14 Content marketing tips to improve your brand visibility](https://www.semrush.com/blog/content-marketing-tips/) | Semrush Blog | 95 | AI Search | 2026-11-26 11:48 UTC |
 | [10 tactics that actually work to get backlinks to your site in 2027](https://www.semrush.com/blog/how-to-get-backlinks/) | Semrush Blog | 95 | Links | 2026-11-25 14:58 UTC |
 | [10 ways to use Semrush historical data (with examples)](https://www.semrush.com/blog/semrush-historical-data/) | Semrush Blog | 95 | AI Search | 2026-11-25 12:07 UTC |

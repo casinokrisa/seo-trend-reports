@@ -18,7 +18,7 @@ Window: last 36 hours. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
-| _No site items in window_ |  |  |  |  |
+| [Google Search Ranking Volatility - The Calm Before The Storm](https://www.seroundtable.com/google-search-ranking-volatility-calm-before-the-storm-42638.html) | Search Engine Roundtable | 210 | Links | 2026-11-29 13:59 UTC |
 
 ## Notes for manual writing
 
