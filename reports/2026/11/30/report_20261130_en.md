@@ -18,7 +18,8 @@ Window: last 36 hours. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
-| [Click Data Coming To Google Search Console Generative Al Report](https://www.seroundtable.com/google-search-console-to-add-click-data-for-generative-al-features-report-42639.html) | Search Engine Roundtable | 210 | GSC | 2026-11-29 19:10 UTC |
+| [Google Search Hanukkah Menorah Is Live For 2026](https://www.seroundtable.com/google-hanukkah-menorah-easter-egg-42641.html) | Search Engine Roundtable | 190 | AI Search | 2026-11-30 01:45 UTC |
+| [Click Data Coming To Google Search Console Generative Al Report](https://www.seroundtable.com/google-search-console-to-add-click-data-for-generative-al-features-report-42639.html) | Search Engine Roundtable | 190 | GSC | 2026-11-29 19:10 UTC |
 | [Google Search Ranking Volatility - The Calm Before The Storm](https://www.seroundtable.com/google-search-ranking-volatility-calm-before-the-storm-42638.html) | Search Engine Roundtable | 190 | Links | 2026-11-29 13:59 UTC |
 
 ## Notes for manual writing
