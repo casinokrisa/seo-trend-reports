@@ -1,4 +1,4 @@
-# Reddit SEO Trend Report - 2026-12-01
+# Reddit SEO Trend Report - 2026-12-02
 
 ## Today's Trending Posts
 
@@ -18,8 +18,8 @@ Window: last 36 hours. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
-| [How to be heard within the AI search conversation](https://developers.google.com/search/blog/2026/12/the-ai-search-conversation) | Google Search Central Blog | 230 | AI Search | 2026-12-01 00:00 UTC |
-| [Deeper insights into your Search generative AI and property group performance in Search Console](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights) | Google Search Central Blog | 230 | Indexing | 2026-12-01 00:00 UTC |
+| [How to be heard within the AI search conversation](https://developers.google.com/search/blog/2026/12/the-ai-search-conversation) | Google Search Central Blog | 210 | AI Search | 2026-12-01 00:00 UTC |
+| [Deeper insights into your Search generative AI and property group performance in Search Console](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights) | Google Search Central Blog | 210 | Indexing | 2026-12-01 00:00 UTC |
 | [Daily Search Forum Recap: December 1, 2026](https://www.seroundtable.com/recap-12-01-2026-42653.html) | Search Engine Roundtable | 190 | GSC | 2026-12-01 15:00 UTC |
 | [Google Search Console Generative Al Click, Query &amp; Impression Share Data](https://www.seroundtable.com/google-search-console-generative-ai-data-42650.html) | Search Engine Roundtable | 190 | GSC | 2026-12-01 13:30 UTC |
 | [Google Search Console Cross Property Dashboard For Web, Social &amp; Video](https://www.seroundtable.com/google-search-console-cross-property-dashboard-42649.html) | Search Engine Roundtable | 190 | GSC | 2026-12-01 13:30 UTC |
@@ -32,9 +32,6 @@ Window: last 36 hours. Reddit is enriched with score/comments (best-effort).
 | [Google Ads Documents Agency &amp; Third-Party Partner Verification Requirement](https://www.seroundtable.com/google-ads-agency-and-third-party-partner-verification-requirement-42652.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-01 12:21 UTC |
 | [Google Discover With Older Content Again](https://www.seroundtable.com/google-discover-older-content-42643.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-01 12:11 UTC |
 | [Google Seasonal Holidays 2026 Doodle](https://www.seroundtable.com/google-seasonal-holidays-2026-doodle-42651.html) | Search Engine Roundtable | 190 | Links | 2026-12-01 11:00 UTC |
-| [Daily Search Forum Recap: November 30, 2026](https://www.seroundtable.com/recap-11-30-2026-42642.html) | Search Engine Roundtable | 170 | AI Search | 2026-11-30 15:00 UTC |
-| [Report: Google Search To Transform Into Personal Knowledge Agent In 2027](https://www.seroundtable.com/google-search-personal-knowledge-agent-42644.html) | Search Engine Roundtable | 170 | General | 2026-11-30 13:51 UTC |
-| [Reddit Continues To Decline In Google &amp; Stock Price](https://www.seroundtable.com/reddit-continues-to-decline-42637.html) | Search Engine Roundtable | 170 | General | 2026-11-30 12:51 UTC |
 | [Can search engines detect AI content? (And do they care?)](https://www.semrush.com/blog/can-search-engines-detect-ai-content/) | Semrush Blog | 130 | AI Search | 2026-12-01 11:20 UTC |
 | [ChatGPT ads: How to run them and control your costs](https://www.semrush.com/blog/run-ads-on-chatgpt/) | Semrush Blog | 130 | AI Search | 2026-12-01 11:07 UTC |
 | [What is content engineering? A step-by-step guide](https://www.semrush.com/blog/content-engineering/) | Semrush Blog | 130 | Content | 2026-12-01 10:51 UTC |

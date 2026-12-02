@@ -1,4 +1,4 @@
-# SEO Weekly Trend Report - 2026-12-01
+# SEO Weekly Trend Report - 2026-12-02
 
 ## Weekly trending posts
 
@@ -12,8 +12,8 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
-| [How to be heard within the AI search conversation](https://developers.google.com/search/blog/2026/12/the-ai-search-conversation) | Google Search Central Blog | 230 | AI Search | 2026-12-01 00:00 UTC |
-| [Deeper insights into your Search generative AI and property group performance in Search Console](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights) | Google Search Central Blog | 230 | Indexing | 2026-12-01 00:00 UTC |
+| [How to be heard within the AI search conversation](https://developers.google.com/search/blog/2026/12/the-ai-search-conversation) | Google Search Central Blog | 210 | AI Search | 2026-12-01 00:00 UTC |
+| [Deeper insights into your Search generative AI and property group performance in Search Console](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights) | Google Search Central Blog | 210 | Indexing | 2026-12-01 00:00 UTC |
 | [Daily Search Forum Recap: December 1, 2026](https://www.seroundtable.com/recap-12-01-2026-42653.html) | Search Engine Roundtable | 190 | GSC | 2026-12-01 15:00 UTC |
 | [Google Search Console Generative Al Click, Query &amp; Impression Share Data](https://www.seroundtable.com/google-search-console-generative-ai-data-42650.html) | Search Engine Roundtable | 190 | GSC | 2026-12-01 13:30 UTC |
 | [Google Search Console Cross Property Dashboard For Web, Social &amp; Video](https://www.seroundtable.com/google-search-console-cross-property-dashboard-42649.html) | Search Engine Roundtable | 190 | GSC | 2026-12-01 13:30 UTC |
@@ -37,7 +37,6 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 | [DIY SEO: 6 steps anyone can follow to get results](https://www.semrush.com/blog/diy-seo/) | Semrush Blog | 110 | AI Search | 2026-11-30 10:39 UTC |
 | [What can you do with a free Semrush account?](https://www.semrush.com/blog/what-can-i-do-with-a-free-account-from-semrush/) | Semrush Blog | 110 | Migration | 2026-11-30 10:21 UTC |
 | [AI Overviews Cut CTR by −24.4% in France (3 Month Update)](https://ahrefs.com/blog/ai-overviews-ctr-france/) | Ahrefs Blog | 105 | GSC | 2026-11-26 11:04 UTC |
-| [AI Sentiment Analysis for Brands: How to Track and Improve What AI Says About You](https://ahrefs.com/blog/ai-sentiment-analysis/) | Ahrefs Blog | 105 | AI Search | 2026-11-25 08:18 UTC |
 | [16 best competitor analysis tools for 2027 (compared)](https://www.semrush.com/blog/competitor-analysis-tools/) | Semrush Blog | 95 | AI Search | 2026-11-27 15:14 UTC |
 | [The marketing funnel: what it is and how to build one](https://www.semrush.com/blog/marketing-funnel/) | Semrush Blog | 95 | Migration | 2026-11-26 15:08 UTC |
 | [14 Content marketing tips to improve your brand visibility](https://www.semrush.com/blog/content-marketing-tips/) | Semrush Blog | 95 | AI Search | 2026-11-26 11:48 UTC |
