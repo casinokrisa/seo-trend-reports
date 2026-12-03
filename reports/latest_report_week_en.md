@@ -35,10 +35,9 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 | [Can search engines detect AI content? (And do they care?)](https://www.semrush.com/blog/can-search-engines-detect-ai-content/) | Semrush Blog | 110 | AI Search | 2026-12-01 11:20 UTC |
 | [ChatGPT ads: How to run them and control your costs](https://www.semrush.com/blog/run-ads-on-chatgpt/) | Semrush Blog | 110 | AI Search | 2026-12-01 11:07 UTC |
 | [What is content engineering? A step-by-step guide](https://www.semrush.com/blog/content-engineering/) | Semrush Blog | 110 | Content | 2026-12-01 10:51 UTC |
-| [Reddit strategy for AI visibility: What's changed for 2027?](https://www.semrush.com/blog/reddit-strategy-for-ai-visibility/) | Semrush Blog | 110 | AI Search | 2026-11-30 10:55 UTC |
-| [DIY SEO: 6 steps anyone can follow to get results](https://www.semrush.com/blog/diy-seo/) | Semrush Blog | 110 | AI Search | 2026-11-30 10:39 UTC |
-| [What can you do with a free Semrush account?](https://www.semrush.com/blog/what-can-i-do-with-a-free-account-from-semrush/) | Semrush Blog | 110 | Migration | 2026-11-30 10:21 UTC |
-| [AI Overviews Cut CTR by −24.4% in France (3 Month Update)](https://ahrefs.com/blog/ai-overviews-ctr-france/) | Ahrefs Blog | 105 | GSC | 2026-11-26 11:04 UTC |
+| [Reddit strategy for AI visibility: What's changed for 2027?](https://www.semrush.com/blog/reddit-strategy-for-ai-visibility/) | Semrush Blog | 95 | AI Search | 2026-11-30 10:55 UTC |
+| [DIY SEO: 6 steps anyone can follow to get results](https://www.semrush.com/blog/diy-seo/) | Semrush Blog | 95 | AI Search | 2026-11-30 10:39 UTC |
+| [What can you do with a free Semrush account?](https://www.semrush.com/blog/what-can-i-do-with-a-free-account-from-semrush/) | Semrush Blog | 95 | Migration | 2026-11-30 10:21 UTC |
 | [16 best competitor analysis tools for 2027 (compared)](https://www.semrush.com/blog/competitor-analysis-tools/) | Semrush Blog | 95 | AI Search | 2026-11-27 15:14 UTC |
 | [The marketing funnel: what it is and how to build one](https://www.semrush.com/blog/marketing-funnel/) | Semrush Blog | 95 | Migration | 2026-11-26 15:08 UTC |
 | [14 Content marketing tips to improve your brand visibility](https://www.semrush.com/blog/content-marketing-tips/) | Semrush Blog | 95 | AI Search | 2026-11-26 11:48 UTC |
