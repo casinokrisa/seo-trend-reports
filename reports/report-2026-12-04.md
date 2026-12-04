@@ -30,7 +30,6 @@ Window: last 36 hours. Reddit is enriched with score/comments (best-effort).
 | [Google Corrects How Googlebot Interprets robots.txt Specs](https://www.seroundtable.com/googlebot-interprets-robots-txt-specifications-42670.html) | Search Engine Roundtable | 190 | Indexing | 2026-12-03 12:21 UTC |
 | [Google AI Overviews With Follow Up Query Carousel](https://www.seroundtable.com/google-ai-overviews-follow-up-query-carousel-42660.html) | Search Engine Roundtable | 190 | Links | 2026-12-03 12:11 UTC |
 | [Google Shopping Ads Being Removed From Italy On Dec. 16](https://www.seroundtable.com/google-shopping-ads-italy-removal-42672.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-03 12:05 UTC |
-| [Gemini 4 Powers Google Search Live](https://www.seroundtable.com/google-search-live-gemini-4-42668.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-02 17:49 UTC |
 | [For smaller brands, the AI search opportunity is in the long tail](https://www.semrush.com/blog/for-smaller-brands-the-ai-search-opportunity-is-in-the-long-tail/) | Semrush Blog | 130 | AI Search | 2026-12-03 15:05 UTC |
 | [AI citations vs. mentions: differences and how to track both](https://www.semrush.com/blog/ai-citations-vs-mentions/) | Semrush Blog | 130 | AI Search | 2026-12-03 14:54 UTC |
 | [AI reputation management: Correct false AI claims](https://www.semrush.com/blog/ai-reputation-management/) | Semrush Blog | 130 | AI Search | 2026-12-03 14:41 UTC |
