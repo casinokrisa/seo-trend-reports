@@ -1,4 +1,4 @@
-# SEO Weekly Trend Report - 2026-12-04
+# SEO Weekly Trend Report - 2026-12-05
 
 ## Weekly trending posts
 
@@ -12,7 +12,7 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
-| [Added button label options and a new button attribute to the favorites documentation](https://developers.google.com/search/updates) | Google Search Central (docs updates) | 220 | Migration | 2026-12-04 00:00 UTC |
+| [Added button label options and a new button attribute to the favorites documentation](https://developers.google.com/search/updates) | Google Search Central (docs updates) | 200 | Migration | 2026-12-04 00:00 UTC |
 | [How to be heard within the AI search conversation](https://developers.google.com/search/blog/2026/12/the-ai-search-conversation) | Google Search Central Blog | 195 | AI Search | 2026-12-01 00:00 UTC |
 | [Deeper insights into your Search generative AI and property group performance in Search Console](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights) | Google Search Central Blog | 195 | Indexing | 2026-12-01 00:00 UTC |
 | [New Google AI Mode Navigational Site Feature](https://www.seroundtable.com/google-ai-mode-navigational-site-feature-42688.html) | Search Engine Roundtable | 190 | Links | 2026-12-04 15:15 UTC |
@@ -25,8 +25,8 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 | [Bing Tests Expanding Local Pack Maps](https://www.seroundtable.com/bing-local-pack-maps-expanding-42435.html) | Search Engine Roundtable | 190 | Local SEO | 2026-12-04 12:21 UTC |
 | [Google AI Mode Thumbs Up Emoji Reactions On Queries](https://www.seroundtable.com/google-ai-mode-thumbs-up-emoji-queries-42675.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-04 12:11 UTC |
 | [Posts On Google Search Central Live 2026 Event](https://www.seroundtable.com/google-search-central-live-2026-42683.html) | Search Engine Roundtable | 190 | Content | 2026-12-04 11:12 UTC |
-| [Google Aggregator &amp; Supplier Features Can Show In AI Mode / AI Overviews](https://www.seroundtable.com/google-aggregator-supplier-ai-search-42682.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-04 02:13 UTC |
-| [Gemini 4 Neon Now On Google AI Mode For Subscribers](https://www.seroundtable.com/google-ai-mode-gemini-4-neon-42681.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-04 02:02 UTC |
+| [Google Aggregator &amp; Supplier Features Can Show In AI Mode / AI Overviews](https://www.seroundtable.com/google-aggregator-supplier-ai-search-42682.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-04 02:13 UTC |
+| [Gemini 4 Neon Now On Google AI Mode For Subscribers](https://www.seroundtable.com/google-ai-mode-gemini-4-neon-42681.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-04 02:02 UTC |
 | [Comparison Shopping Service (CSS) To Control Google Shopping Ads Carousel](https://www.seroundtable.com/css-google-shopping-carousel-changes-42679.html) | Search Engine Roundtable | 170 | General | 2026-12-03 18:45 UTC |
 | [Lost Followers With Google Search Profile Favorites Change - It's Migrating](https://www.seroundtable.com/lost-followers-google-search-profile-favorites-42678.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-03 17:57 UTC |
 | [Daily Search Forum Recap: December 3, 2026](https://www.seroundtable.com/recap-12-03-2026-42674.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-03 15:00 UTC |
