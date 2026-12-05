@@ -18,8 +18,8 @@ Window: last 36 hours. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
-| [New Google AI Mode Navigational Site Feature](https://www.seroundtable.com/google-ai-mode-navigational-site-feature-42688.html) | Search Engine Roundtable | 190 | Links | 2026-12-04 15:15 UTC |
-| [Daily Search Forum Recap: December 4, 2026](https://www.seroundtable.com/recap-12-04-2026-42684.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-04 15:00 UTC |
+| [New Google AI Mode Navigational Site Feature](https://www.seroundtable.com/google-ai-mode-navigational-site-feature-42688.html) | Search Engine Roundtable | 170 | Links | 2026-12-04 15:15 UTC |
+| [Daily Search Forum Recap: December 4, 2026](https://www.seroundtable.com/recap-12-04-2026-42684.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-04 15:00 UTC |
 | [Google Updates Favorites Button Docs With More Customizations &amp; Info](https://www.seroundtable.com/google-updates-favorites-button-documentation-42685.html) | Search Engine Roundtable | 170 | General | 2026-12-04 13:17 UTC |
 | [Search News Buzz Video Recap: Google AI Click Data Is Here, Google To Transform Into Personal Knowledge Agent, 23 Years Of Service &amp; More](https://www.seroundtable.com/video-12-04-2026-42677.html) | Search Engine Roundtable | 170 | GSC | 2026-12-04 13:01 UTC |
 | [Google Ads Exact &amp; Phrase Match Are Eligible For AI Overviews &amp; AI Mode](https://www.seroundtable.com/google-ads-exact-phrase-match-ai-42680.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-04 12:51 UTC |
@@ -28,8 +28,6 @@ Window: last 36 hours. Reddit is enriched with score/comments (best-effort).
 | [Bing Tests Expanding Local Pack Maps](https://www.seroundtable.com/bing-local-pack-maps-expanding-42435.html) | Search Engine Roundtable | 170 | Local SEO | 2026-12-04 12:21 UTC |
 | [Google AI Mode Thumbs Up Emoji Reactions On Queries](https://www.seroundtable.com/google-ai-mode-thumbs-up-emoji-queries-42675.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-04 12:11 UTC |
 | [Posts On Google Search Central Live 2026 Event](https://www.seroundtable.com/google-search-central-live-2026-42683.html) | Search Engine Roundtable | 170 | Content | 2026-12-04 11:12 UTC |
-| [Google Aggregator &amp; Supplier Features Can Show In AI Mode / AI Overviews](https://www.seroundtable.com/google-aggregator-supplier-ai-search-42682.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-04 02:13 UTC |
-| [Gemini 4 Neon Now On Google AI Mode For Subscribers](https://www.seroundtable.com/google-ai-mode-gemini-4-neon-42681.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-04 02:02 UTC |
 
 ## Notes for manual writing
 
