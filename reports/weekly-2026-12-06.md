@@ -12,6 +12,7 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
+| [Google Search Interview On 2027, Search Console Releases, AI Agents &amp; More](https://www.seroundtable.com/google-search-interview-2027-42695.html) | Search Engine Roundtable | 210 | GSC | 2026-12-06 15:55 UTC |
 | [Added button label options and a new button attribute to the favorites documentation](https://developers.google.com/search/updates) | Google Search Central (docs updates) | 200 | Migration | 2026-12-04 00:00 UTC |
 | [How to be heard within the AI search conversation](https://developers.google.com/search/blog/2026/12/the-ai-search-conversation) | Google Search Central Blog | 195 | AI Search | 2026-12-01 00:00 UTC |
 | [Deeper insights into your Search generative AI and property group performance in Search Console](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights) | Google Search Central Blog | 195 | Indexing | 2026-12-01 00:00 UTC |
@@ -27,12 +28,11 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 | [Posts On Google Search Central Live 2026 Event](https://www.seroundtable.com/google-search-central-live-2026-42683.html) | Search Engine Roundtable | 170 | Content | 2026-12-04 11:12 UTC |
 | [Google Aggregator &amp; Supplier Features Can Show In AI Mode / AI Overviews](https://www.seroundtable.com/google-aggregator-supplier-ai-search-42682.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-04 02:13 UTC |
 | [Gemini 4 Neon Now On Google AI Mode For Subscribers](https://www.seroundtable.com/google-ai-mode-gemini-4-neon-42681.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-04 02:02 UTC |
-| [Comparison Shopping Service (CSS) To Control Google Shopping Ads Carousel](https://www.seroundtable.com/css-google-shopping-carousel-changes-42679.html) | Search Engine Roundtable | 170 | General | 2026-12-03 18:45 UTC |
-| [Lost Followers With Google Search Profile Favorites Change - It's Migrating](https://www.seroundtable.com/lost-followers-google-search-profile-favorites-42678.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-03 17:57 UTC |
-| [Daily Search Forum Recap: December 3, 2026](https://www.seroundtable.com/recap-12-03-2026-42674.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-03 15:00 UTC |
-| [For smaller brands, the AI search opportunity is in the long tail](https://www.semrush.com/blog/for-smaller-brands-the-ai-search-opportunity-is-in-the-long-tail/) | Semrush Blog | 110 | AI Search | 2026-12-03 15:05 UTC |
-| [AI citations vs. mentions: differences and how to track both](https://www.semrush.com/blog/ai-citations-vs-mentions/) | Semrush Blog | 110 | AI Search | 2026-12-03 14:54 UTC |
-| [AI reputation management: Correct false AI claims](https://www.semrush.com/blog/ai-reputation-management/) | Semrush Blog | 110 | AI Search | 2026-12-03 14:41 UTC |
+| [Comparison Shopping Service (CSS) To Control Google Shopping Ads Carousel](https://www.seroundtable.com/css-google-shopping-carousel-changes-42679.html) | Search Engine Roundtable | 155 | General | 2026-12-03 18:45 UTC |
+| [Lost Followers With Google Search Profile Favorites Change - It's Migrating](https://www.seroundtable.com/lost-followers-google-search-profile-favorites-42678.html) | Search Engine Roundtable | 155 | AI Search | 2026-12-03 17:57 UTC |
+| [For smaller brands, the AI search opportunity is in the long tail](https://www.semrush.com/blog/for-smaller-brands-the-ai-search-opportunity-is-in-the-long-tail/) | Semrush Blog | 95 | AI Search | 2026-12-03 15:05 UTC |
+| [AI citations vs. mentions: differences and how to track both](https://www.semrush.com/blog/ai-citations-vs-mentions/) | Semrush Blog | 95 | AI Search | 2026-12-03 14:54 UTC |
+| [AI reputation management: Correct false AI claims](https://www.semrush.com/blog/ai-reputation-management/) | Semrush Blog | 95 | AI Search | 2026-12-03 14:41 UTC |
 | [Semrush vs. Peec AI: Track prompts, or win them?](https://www.semrush.com/blog/semrush-vs-peec-ai/) | Semrush Blog | 95 | AI Search | 2026-12-02 12:33 UTC |
 | [How to choose an AI visibility platform with a pilot test](https://www.semrush.com/blog/choosing-ai-visibility-provider/) | Semrush Blog | 95 | AI Search | 2026-12-02 12:23 UTC |
 | [Can search engines detect AI content? (And do they care?)](https://www.semrush.com/blog/can-search-engines-detect-ai-content/) | Semrush Blog | 95 | AI Search | 2026-12-01 11:20 UTC |
