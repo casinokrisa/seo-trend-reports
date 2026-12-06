@@ -1,4 +1,4 @@
-# SEO Weekly Trend Report - 2026-12-05
+# SEO Weekly Trend Report - 2026-12-06
 
 ## Weekly trending posts
 
