@@ -1,4 +1,4 @@
-# Reddit SEO Trend Report - 2026-12-06
+# Reddit SEO Trend Report - 2026-12-07
 
 ## Today's Trending Posts
 
@@ -18,7 +18,7 @@ Window: last 36 hours. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
-| [Google Search Interview On 2027, Search Console Releases, AI Agents &amp; More](https://www.seroundtable.com/google-search-interview-2027-42695.html) | Search Engine Roundtable | 210 | GSC | 2026-12-06 15:55 UTC |
+| [Google Search Interview On 2027, Search Console Releases, AI Agents &amp; More](https://www.seroundtable.com/google-search-interview-2027-42695.html) | Search Engine Roundtable | 190 | GSC | 2026-12-06 15:55 UTC |
 
 ## Notes for manual writing
 

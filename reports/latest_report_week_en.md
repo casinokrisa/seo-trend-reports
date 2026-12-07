@@ -1,4 +1,4 @@
-# SEO Weekly Trend Report - 2026-12-06
+# SEO Weekly Trend Report - 2026-12-07
 
 ## Weekly trending posts
 
@@ -12,10 +12,10 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
-| [Google Search Interview On 2027, Search Console Releases, AI Agents &amp; More](https://www.seroundtable.com/google-search-interview-2027-42695.html) | Search Engine Roundtable | 210 | GSC | 2026-12-06 15:55 UTC |
-| [Added button label options and a new button attribute to the favorites documentation](https://developers.google.com/search/updates) | Google Search Central (docs updates) | 200 | Migration | 2026-12-04 00:00 UTC |
 | [How to be heard within the AI search conversation](https://developers.google.com/search/blog/2026/12/the-ai-search-conversation) | Google Search Central Blog | 195 | AI Search | 2026-12-01 00:00 UTC |
 | [Deeper insights into your Search generative AI and property group performance in Search Console](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights) | Google Search Central Blog | 195 | Indexing | 2026-12-01 00:00 UTC |
+| [Google Search Interview On 2027, Search Console Releases, AI Agents &amp; More](https://www.seroundtable.com/google-search-interview-2027-42695.html) | Search Engine Roundtable | 190 | GSC | 2026-12-06 15:55 UTC |
+| [Added button label options and a new button attribute to the favorites documentation](https://developers.google.com/search/updates) | Google Search Central (docs updates) | 185 | Migration | 2026-12-04 00:00 UTC |
 | [New Google AI Mode Navigational Site Feature](https://www.seroundtable.com/google-ai-mode-navigational-site-feature-42688.html) | Search Engine Roundtable | 170 | Links | 2026-12-04 15:15 UTC |
 | [Daily Search Forum Recap: December 4, 2026](https://www.seroundtable.com/recap-12-04-2026-42684.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-04 15:00 UTC |
 | [Google Updates Favorites Button Docs With More Customizations &amp; Info](https://www.seroundtable.com/google-updates-favorites-button-documentation-42685.html) | Search Engine Roundtable | 170 | General | 2026-12-04 13:17 UTC |
@@ -26,8 +26,8 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 | [Bing Tests Expanding Local Pack Maps](https://www.seroundtable.com/bing-local-pack-maps-expanding-42435.html) | Search Engine Roundtable | 170 | Local SEO | 2026-12-04 12:21 UTC |
 | [Google AI Mode Thumbs Up Emoji Reactions On Queries](https://www.seroundtable.com/google-ai-mode-thumbs-up-emoji-queries-42675.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-04 12:11 UTC |
 | [Posts On Google Search Central Live 2026 Event](https://www.seroundtable.com/google-search-central-live-2026-42683.html) | Search Engine Roundtable | 170 | Content | 2026-12-04 11:12 UTC |
-| [Google Aggregator &amp; Supplier Features Can Show In AI Mode / AI Overviews](https://www.seroundtable.com/google-aggregator-supplier-ai-search-42682.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-04 02:13 UTC |
-| [Gemini 4 Neon Now On Google AI Mode For Subscribers](https://www.seroundtable.com/google-ai-mode-gemini-4-neon-42681.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-04 02:02 UTC |
+| [Google Aggregator &amp; Supplier Features Can Show In AI Mode / AI Overviews](https://www.seroundtable.com/google-aggregator-supplier-ai-search-42682.html) | Search Engine Roundtable | 155 | AI Search | 2026-12-04 02:13 UTC |
+| [Gemini 4 Neon Now On Google AI Mode For Subscribers](https://www.seroundtable.com/google-ai-mode-gemini-4-neon-42681.html) | Search Engine Roundtable | 155 | AI Search | 2026-12-04 02:02 UTC |
 | [Comparison Shopping Service (CSS) To Control Google Shopping Ads Carousel](https://www.seroundtable.com/css-google-shopping-carousel-changes-42679.html) | Search Engine Roundtable | 155 | General | 2026-12-03 18:45 UTC |
 | [Lost Followers With Google Search Profile Favorites Change - It's Migrating](https://www.seroundtable.com/lost-followers-google-search-profile-favorites-42678.html) | Search Engine Roundtable | 155 | AI Search | 2026-12-03 17:57 UTC |
 | [For smaller brands, the AI search opportunity is in the long tail](https://www.semrush.com/blog/for-smaller-brands-the-ai-search-opportunity-is-in-the-long-tail/) | Semrush Blog | 95 | AI Search | 2026-12-03 15:05 UTC |
