@@ -12,6 +12,7 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
+| [Ported still-relevant guidance from 2006 blog posts](https://developers.google.com/search/updates) | Google Search Central (docs updates) | 220 | Local SEO | 2026-12-07 00:00 UTC |
 | [Google Discover Combats AI Slop &amp; Eligibility Gate](https://www.seroundtable.com/google-discover-ai-slop-eligibility-gate-42689.html) | Search Engine Roundtable | 210 | AI Search | 2026-12-07 12:51 UTC |
 | [Google Ads Are Coming To Gemini Suggests Google Job Posting](https://www.seroundtable.com/google-ads-to-gemini-42692.html) | Search Engine Roundtable | 210 | AI Search | 2026-12-07 12:41 UTC |
 | [OpenAI Tests More Visual ChatGPT Ads With Call-To-Action](https://www.seroundtable.com/visual-chatgpt-ads-42697.html) | Search Engine Roundtable | 210 | AI Search | 2026-12-07 12:31 UTC |
@@ -20,9 +21,8 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 | [Google Added googsrc=ai-uk To UK Google Search AI Features On Dec 1](https://www.seroundtable.com/googsrc-ai-uk-42686.html) | Search Engine Roundtable | 210 | Links | 2026-12-07 12:11 UTC |
 | [How to be heard within the AI search conversation](https://developers.google.com/search/blog/2026/12/the-ai-search-conversation) | Google Search Central Blog | 195 | AI Search | 2026-12-01 00:00 UTC |
 | [Deeper insights into your Search generative AI and property group performance in Search Console](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights) | Google Search Central Blog | 195 | Indexing | 2026-12-01 00:00 UTC |
-| [Google Search Interview On 2027, Search Console Releases, AI Agents &amp; More](https://www.seroundtable.com/google-search-interview-2027-42695.html) | Search Engine Roundtable | 190 | GSC | 2026-12-06 15:55 UTC |
-| [Added button label options and a new button attribute to the favorites documentation](https://developers.google.com/search/updates) | Google Search Central (docs updates) | 185 | Migration | 2026-12-04 00:00 UTC |
-| [New Google AI Mode Navigational Site Feature](https://www.seroundtable.com/google-ai-mode-navigational-site-feature-42688.html) | Search Engine Roundtable | 170 | Links | 2026-12-04 15:15 UTC |
+| [Google Search Interview On 2027, Search Console Releases, AI Agents &amp; More](https://www.seroundtable.com/google-search-interview-2027-42695.html) | Search Engine Roundtable | 170 | GSC | 2026-12-06 15:55 UTC |
+| [New Google AI Mode Navigational Site Feature](https://www.seroundtable.com/google-ai-mode-navigational-site-feature-42688.html) | Search Engine Roundtable | 155 | Links | 2026-12-04 15:15 UTC |
 | [Daily Search Forum Recap: December 4, 2026](https://www.seroundtable.com/recap-12-04-2026-42684.html) | Search Engine Roundtable | 155 | AI Search | 2026-12-04 15:00 UTC |
 | [Google Updates Favorites Button Docs With More Customizations &amp; Info](https://www.seroundtable.com/google-updates-favorites-button-documentation-42685.html) | Search Engine Roundtable | 155 | General | 2026-12-04 13:17 UTC |
 | [Search News Buzz Video Recap: Google AI Click Data Is Here, Google To Transform Into Personal Knowledge Agent, 23 Years Of Service &amp; More](https://www.seroundtable.com/video-12-04-2026-42677.html) | Search Engine Roundtable | 155 | GSC | 2026-12-04 13:01 UTC |
