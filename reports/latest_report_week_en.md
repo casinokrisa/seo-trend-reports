@@ -22,13 +22,13 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 | [Unified Pricing View In Google Merchant Center](https://www.seroundtable.com/google-merchant-center-unified-pricing-view-42706.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-07 20:22 UTC |
 | [Google Shares A Notification Over Blocking Googlebot With HTTP 403](https://www.seroundtable.com/google-notification-blocking-googlebot-http-403-42705.html) | Search Engine Roundtable | 190 | GSC | 2026-12-07 20:05 UTC |
 | [Google Search Console Precision Improvements In Branded Query Classification](https://www.seroundtable.com/google-search-console-improvements-in-branded-query-classification-42704.html) | Search Engine Roundtable | 190 | GSC | 2026-12-07 17:38 UTC |
-| [Bing Search Hanukkah Dreidel Game](https://www.seroundtable.com/bing-hanukkah-dreidel-game-42702.html) | Search Engine Roundtable | 190 | General | 2026-12-07 16:20 UTC |
+| [Bing Search Hanukkah Dreidel Game](https://www.seroundtable.com/bing-hanukkah-dreidel-game-42702.html) | Search Engine Roundtable | 170 | General | 2026-12-07 16:20 UTC |
 | [Report: $130 Billion Public Company Dropped Out Of Google Search Over Tech Issue?](https://www.seroundtable.com/billion-dollar-google-penalty-42701.html) | Search Engine Roundtable | 170 | General | 2026-12-07 15:52 UTC |
 | [Daily Search Forum Recap: December 7, 2026](https://www.seroundtable.com/recap-12-07-2026-42698.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-07 15:00 UTC |
 | [Google Discover Combats AI Slop &amp; Eligibility Gate](https://www.seroundtable.com/google-discover-ai-slop-eligibility-gate-42689.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-07 12:51 UTC |
 | [Google Ads Are Coming To Gemini Suggests Google Job Posting](https://www.seroundtable.com/google-ads-to-gemini-42692.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-07 12:41 UTC |
 | [OpenAI Tests More Visual ChatGPT Ads With Call-To-Action](https://www.seroundtable.com/visual-chatgpt-ads-42697.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-07 12:31 UTC |
-| [How to track changes in search demand with Semrush MCP](https://www.semrush.com/blog/track-changes-in-search-demand/) | Semrush Blog | 150 | General | 2026-12-08 10:13 UTC |
+| [How to track changes in search demand with Semrush MCP](https://www.semrush.com/blog/track-changes-in-search-demand/) | Semrush Blog | 130 | General | 2026-12-08 10:13 UTC |
 | [Google Search Console now reports AI search clicks](https://www.semrush.com/blog/google-search-console-reports-ai-search-clicks/) | Semrush Blog | 110 | GSC | 2026-12-07 12:03 UTC |
 | [For smaller brands, the AI search opportunity is in the long tail](https://www.semrush.com/blog/for-smaller-brands-the-ai-search-opportunity-is-in-the-long-tail/) | Semrush Blog | 95 | AI Search | 2026-12-03 15:05 UTC |
 | [AI citations vs. mentions: differences and how to track both](https://www.semrush.com/blog/ai-citations-vs-mentions/) | Semrush Blog | 95 | AI Search | 2026-12-03 14:54 UTC |
