@@ -1,4 +1,4 @@
-# Reddit SEO Trend Report - 2026-12-10
+# Reddit SEO Trend Report - 2026-12-11
 
 ## Today's Trending Posts
 
@@ -18,23 +18,23 @@ Window: last 36 hours. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
-| [Google Analytics Now Has Search Console Generative AI Metrics](https://www.seroundtable.com/google-analytics-search-console-generative-ai-metrics-42740.html) | Search Engine Roundtable | 210 | GSC | 2026-12-10 20:10 UTC |
+| [Search News Buzz Video Recap: Google December 2026 Spam Update Review, Search Console AI API, Google Search Is Iterating &amp; Ads Are Reinventing](https://www.seroundtable.com/video-12-11-2026-42735.html) | Search Engine Roundtable | 210 | GSC | 2026-12-11 13:01 UTC |
+| [Google Pre-Core Update Search Volatility Hits Hard](https://www.seroundtable.com/google-pre-core-update-volatility-42744.html) | Search Engine Roundtable | 210 | AI Search | 2026-12-11 12:55 UTC |
+| [Google AI Overviews External Links Drops To 15% After Reaching 70%](https://www.seroundtable.com/google-ai-overviews-external-links-drop-42743.html) | Search Engine Roundtable | 210 | Links | 2026-12-11 12:51 UTC |
+| [Google AI Mode Where To Learn More Cards](https://www.seroundtable.com/google-ai-mode-where-learn-more-42736.html) | Search Engine Roundtable | 210 | Links | 2026-12-11 12:41 UTC |
+| [ChatGPT Business Hub Open To More With New Verification Methods](https://www.seroundtable.com/chatgpt-business-hub-open-to-more-businesses-and-adds-verification-methods-42741.html) | Search Engine Roundtable | 210 | AI Search | 2026-12-11 12:31 UTC |
+| [ChatGPT Business Hub Insights Gets Custom Date Range Selector](https://www.seroundtable.com/chatgpt-business-hub-insights-custom-dates-42738.html) | Search Engine Roundtable | 210 | AI Search | 2026-12-11 12:21 UTC |
+| [Google Ads: Smart Bidding Continuously Learns In The Background](https://www.seroundtable.com/google-ads-smart-bidding-continuously-learns-42733.html) | Search Engine Roundtable | 210 | General | 2026-12-11 12:11 UTC |
+| [ChatGPT Ads: Share Business Agent Links, New Business Agent Ad Layouts &amp; Product Feeds Updates](https://www.seroundtable.com/chatgpt-ads-updates-42742.html) | Search Engine Roundtable | 190 | Links | 2026-12-10 23:54 UTC |
+| [Google Analytics Now Has Search Console Generative AI Metrics](https://www.seroundtable.com/google-analytics-search-console-generative-ai-metrics-42740.html) | Search Engine Roundtable | 190 | GSC | 2026-12-10 20:10 UTC |
 | [Google Ads API Version 26.3 Now Out Available](https://www.seroundtable.com/google-ads-api-version-262-42739.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-10 17:16 UTC |
 | [Google Search Quality Raters Guidelines Updated After Almost 15 Months](https://www.seroundtable.com/google-search-quality-raters-guidelines-updated-42734.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-10 17:00 UTC |
 | [Daily Search Forum Recap: December 10, 2026](https://www.seroundtable.com/recap-12-10-2026-42732.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-10 15:00 UTC |
-| [Google Ads Fixed Ongoing Call Forwarding Bug Impacting Reporting](https://www.seroundtable.com/google-ads-forwarding-numbers-bug-42728.html) | Search Engine Roundtable | 190 | General | 2026-12-10 12:51 UTC |
-| [Google AI Mode Tests URLs On Sponsored Results](https://www.seroundtable.com/google-ai-mode-ads-urls-42727.html) | Search Engine Roundtable | 190 | Links | 2026-12-10 12:41 UTC |
-| [Bots Impacting Google Search Console Performance Reports](https://www.seroundtable.com/google-search-console-performance-reports-bots-42730.html) | Search Engine Roundtable | 190 | GSC | 2026-12-10 12:31 UTC |
-| [Google Search Stock Charts Links To AI Generated Financial Research](https://www.seroundtable.com/google-search-stock-charts-ai-financials-42731.html) | Search Engine Roundtable | 190 | Links | 2026-12-10 12:23 UTC |
-| [Google Ads With You Visit Often Label](https://www.seroundtable.com/google-ads-you-visit-often-label-42713.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-10 12:21 UTC |
-| [Google Ads Asset Studio Now Supports Human Faces](https://www.seroundtable.com/google-ads-asset-studio-human-faces-42729.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-10 12:11 UTC |
-| [Daily Search Forum Recap: December 9, 2026](https://www.seroundtable.com/recap-12-09-2026-42725.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-09 15:00 UTC |
-| [Google Adds API For Search Console AI Performance Data &amp; Platform Properties](https://www.seroundtable.com/google-sc-ai-api-access-42726.html) | Search Engine Roundtable | 170 | GSC | 2026-12-09 14:05 UTC |
-| [OpenAI ChatGPT Hero Ad Units Still Rolling Out](https://www.seroundtable.com/openai-chatgpt-hero-ad-units-42712.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-09 12:51 UTC |
-| [Google December 2026 Spam Update Has Finished Rolling Out](https://www.seroundtable.com/google-december-2026-spam-update-done-42721.html) | Search Engine Roundtable | 170 | General | 2026-12-09 12:45 UTC |
-| [Google AI Mode Broken-Hyphen Article Card Bug Drops The Citations Title Link](https://www.seroundtable.com/google-ai-mode-broken-hyphen-article-card-bug-42690.html) | Search Engine Roundtable | 170 | Links | 2026-12-09 12:41 UTC |
-| [5 ways to increase your website authority](https://www.semrush.com/blog/how-to-build-website-authority/) | Semrush Blog | 150 | Links | 2026-12-10 22:35 UTC |
-| [Everything Old in SEO Is New Again](https://ahrefs.com/blog/everything-old-in-seo-is-new-again/) | Ahrefs Blog | 140 | Indexing | 2026-12-10 11:02 UTC |
+| [Google Ads Fixed Ongoing Call Forwarding Bug Impacting Reporting](https://www.seroundtable.com/google-ads-forwarding-numbers-bug-42728.html) | Search Engine Roundtable | 170 | General | 2026-12-10 12:51 UTC |
+| [Google AI Mode Tests URLs On Sponsored Results](https://www.seroundtable.com/google-ai-mode-ads-urls-42727.html) | Search Engine Roundtable | 170 | Links | 2026-12-10 12:41 UTC |
+| [Bots Impacting Google Search Console Performance Reports](https://www.seroundtable.com/google-search-console-performance-reports-bots-42730.html) | Search Engine Roundtable | 170 | GSC | 2026-12-10 12:31 UTC |
+| [5 ways to increase your website authority](https://www.semrush.com/blog/how-to-build-website-authority/) | Semrush Blog | 130 | Links | 2026-12-10 22:35 UTC |
+| [Everything Old in SEO Is New Again](https://ahrefs.com/blog/everything-old-in-seo-is-new-again/) | Ahrefs Blog | 120 | Indexing | 2026-12-10 11:02 UTC |
 
 ## Notes for manual writing
 
