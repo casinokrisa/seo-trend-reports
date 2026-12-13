@@ -18,7 +18,7 @@ Window: last 36 hours. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
-| _No site items in window_ |  |  |  |  |
+| [Google Drops Its Seasonal Holidays Doodle](https://www.seroundtable.com/google-removes-seasonal-holidays-doodle-42750.html) | Search Engine Roundtable | 190 | General | 2026-12-13 13:17 UTC |
 
 ## Notes for manual writing
 
