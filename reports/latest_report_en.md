@@ -1,4 +1,4 @@
-# Reddit SEO Trend Report - 2026-12-12
+# Reddit SEO Trend Report - 2026-12-13
 
 ## Today's Trending Posts
 
@@ -18,15 +18,7 @@ Window: last 36 hours. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
-| [Daily Search Forum Recap: December 11, 2026](https://www.seroundtable.com/recap-12-11-2026-42745.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-11 15:00 UTC |
-| [Search News Buzz Video Recap: Google December 2026 Spam Update Review, Search Console AI API, Google Search Is Iterating &amp; Ads Are Reinventing](https://www.seroundtable.com/video-12-11-2026-42735.html) | Search Engine Roundtable | 170 | GSC | 2026-12-11 13:01 UTC |
-| [Google Pre-Core Update Search Volatility Hits Hard](https://www.seroundtable.com/google-pre-core-update-volatility-42744.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-11 12:55 UTC |
-| [Google AI Overviews External Links Drops To 15% After Reaching 70%](https://www.seroundtable.com/google-ai-overviews-external-links-drop-42743.html) | Search Engine Roundtable | 170 | Links | 2026-12-11 12:51 UTC |
-| [Google AI Mode Where To Learn More Cards](https://www.seroundtable.com/google-ai-mode-where-learn-more-42736.html) | Search Engine Roundtable | 170 | Links | 2026-12-11 12:41 UTC |
-| [ChatGPT Business Hub Open To More With New Verification Methods](https://www.seroundtable.com/chatgpt-business-hub-open-to-more-businesses-and-adds-verification-methods-42741.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-11 12:31 UTC |
-| [ChatGPT Business Hub Insights Gets Custom Date Range Selector](https://www.seroundtable.com/chatgpt-business-hub-insights-custom-dates-42738.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-11 12:21 UTC |
-| [Google Ads: Smart Bidding Continuously Learns In The Background](https://www.seroundtable.com/google-ads-smart-bidding-continuously-learns-42733.html) | Search Engine Roundtable | 170 | General | 2026-12-11 12:11 UTC |
-| [Google Search Console API adds AI performance data](https://www.semrush.com/blog/search-console-api-ai-performance-data/) | Semrush Blog | 110 | GSC | 2026-12-11 15:10 UTC |
+| _No site items in window_ |  |  |  |  |
 
 ## Notes for manual writing
 

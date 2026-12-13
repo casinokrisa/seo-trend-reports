@@ -1,4 +1,4 @@
-# SEO Weekly Trend Report - 2026-12-12
+# SEO Weekly Trend Report - 2026-12-13
 
 ## Weekly trending posts
 
@@ -27,11 +27,11 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 | [Google Ads API Version 26.3 Now Out Available](https://www.seroundtable.com/google-ads-api-version-262-42739.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-10 17:16 UTC |
 | [Google Search Quality Raters Guidelines Updated After Almost 15 Months](https://www.seroundtable.com/google-search-quality-raters-guidelines-updated-42734.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-10 17:00 UTC |
 | [Daily Search Forum Recap: December 10, 2026](https://www.seroundtable.com/recap-12-10-2026-42732.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-10 15:00 UTC |
-| [Google Ads Fixed Ongoing Call Forwarding Bug Impacting Reporting](https://www.seroundtable.com/google-ads-forwarding-numbers-bug-42728.html) | Search Engine Roundtable | 170 | General | 2026-12-10 12:51 UTC |
-| [Google AI Mode Tests URLs On Sponsored Results](https://www.seroundtable.com/google-ai-mode-ads-urls-42727.html) | Search Engine Roundtable | 170 | Links | 2026-12-10 12:41 UTC |
-| [Everything Old in SEO Is New Again](https://ahrefs.com/blog/everything-old-in-seo-is-new-again/) | Ahrefs Blog | 120 | Indexing | 2026-12-10 11:02 UTC |
+| [Google Ads Fixed Ongoing Call Forwarding Bug Impacting Reporting](https://www.seroundtable.com/google-ads-forwarding-numbers-bug-42728.html) | Search Engine Roundtable | 155 | General | 2026-12-10 12:51 UTC |
+| [Google AI Mode Tests URLs On Sponsored Results](https://www.seroundtable.com/google-ai-mode-ads-urls-42727.html) | Search Engine Roundtable | 155 | Links | 2026-12-10 12:41 UTC |
 | [Google Search Console API adds AI performance data](https://www.semrush.com/blog/search-console-api-ai-performance-data/) | Semrush Blog | 110 | GSC | 2026-12-11 15:10 UTC |
 | [5 ways to increase your website authority](https://www.semrush.com/blog/how-to-build-website-authority/) | Semrush Blog | 110 | Links | 2026-12-10 22:35 UTC |
+| [Everything Old in SEO Is New Again](https://ahrefs.com/blog/everything-old-in-seo-is-new-again/) | Ahrefs Blog | 105 | Indexing | 2026-12-10 11:02 UTC |
 | [How to Get Cited by ChatGPT (Based on Our Data)](https://ahrefs.com/blog/how-to-get-cited-by-chatgpt/) | Ahrefs Blog | 105 | GSC | 2026-12-08 19:30 UTC |
 | [What is keyword intent? How to identify and use it](https://www.semrush.com/blog/keyword-intent/) | Semrush Blog | 95 | AI Search | 2026-12-09 10:48 UTC |
 | [How to track changes in search demand with Semrush MCP](https://www.semrush.com/blog/track-changes-in-search-demand/) | Semrush Blog | 95 | General | 2026-12-08 10:13 UTC |
