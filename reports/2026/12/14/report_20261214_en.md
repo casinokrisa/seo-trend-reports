@@ -28,7 +28,7 @@ Window: last 36 hours. Reddit is enriched with score/comments (best-effort).
 | [Google &amp; Bing New Years Fireworks &amp; Party Poppers](https://www.seroundtable.com/google-and-bing-new-years-42746.html) | Search Engine Roundtable | 190 | General | 2026-12-14 12:05 UTC |
 | [Google Drops Its Seasonal Holidays Doodle](https://www.seroundtable.com/google-removes-seasonal-holidays-doodle-42750.html) | Search Engine Roundtable | 170 | General | 2026-12-13 13:17 UTC |
 | [How to measure GEO success in 5 steps with Semrush](https://www.semrush.com/blog/measure-content-change-ai-visibility/) | Semrush Blog | 150 | General | 2026-12-14 16:40 UTC |
-| [How to do an enterprise SEO audit with Semrush](https://www.semrush.com/blog/enterprise-seo-audit-with-semrush/) | Semrush Blog | 150 | Indexing | 2026-12-14 16:15 UTC |
+| [How to do an enterprise SEO audit with Semrush](https://www.semrush.com/blog/enterprise-seo-audit-with-semrush/) | Semrush Blog | 130 | Indexing | 2026-12-14 16:15 UTC |
 | [Entity-based GEO strategy: Get AI to recognize your brand](https://www.semrush.com/blog/entity-based-geo-strategy/) | Semrush Blog | 130 | AI Search | 2026-12-14 11:37 UTC |
 | [Multi-country AI visibility monitoring: A 4-step guide](https://www.semrush.com/blog/multi-country-ai-visibility/) | Semrush Blog | 130 | AI Search | 2026-12-14 11:23 UTC |
 | [YouTube for AI search: How to get your videos cited](https://www.semrush.com/blog/youtube-for-ai-search/) | Semrush Blog | 130 | AI Search | 2026-12-14 09:41 UTC |

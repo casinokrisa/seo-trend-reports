@@ -30,7 +30,7 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 | [Google AI Mode Where To Learn More Cards](https://www.seroundtable.com/google-ai-mode-where-learn-more-42736.html) | Search Engine Roundtable | 155 | Links | 2026-12-11 12:41 UTC |
 | [ChatGPT Business Hub Open To More With New Verification Methods](https://www.seroundtable.com/chatgpt-business-hub-open-to-more-businesses-and-adds-verification-methods-42741.html) | Search Engine Roundtable | 155 | AI Search | 2026-12-11 12:31 UTC |
 | [How to measure GEO success in 5 steps with Semrush](https://www.semrush.com/blog/measure-content-change-ai-visibility/) | Semrush Blog | 150 | General | 2026-12-14 16:40 UTC |
-| [How to do an enterprise SEO audit with Semrush](https://www.semrush.com/blog/enterprise-seo-audit-with-semrush/) | Semrush Blog | 150 | Indexing | 2026-12-14 16:15 UTC |
+| [How to do an enterprise SEO audit with Semrush](https://www.semrush.com/blog/enterprise-seo-audit-with-semrush/) | Semrush Blog | 130 | Indexing | 2026-12-14 16:15 UTC |
 | [Entity-based GEO strategy: Get AI to recognize your brand](https://www.semrush.com/blog/entity-based-geo-strategy/) | Semrush Blog | 130 | AI Search | 2026-12-14 11:37 UTC |
 | [Multi-country AI visibility monitoring: A 4-step guide](https://www.semrush.com/blog/multi-country-ai-visibility/) | Semrush Blog | 130 | AI Search | 2026-12-14 11:23 UTC |
 | [YouTube for AI search: How to get your videos cited](https://www.semrush.com/blog/youtube-for-ai-search/) | Semrush Blog | 130 | AI Search | 2026-12-14 09:41 UTC |
