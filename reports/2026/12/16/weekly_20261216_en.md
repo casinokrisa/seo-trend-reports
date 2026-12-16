@@ -12,7 +12,7 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
-| [Bing Webmaster Tools Rolls Out Temporary AI Preferences](https://www.seroundtable.com/bing-webmaster-tools-temporary-ai-preferences-42774.html) | Search Engine Roundtable | 210 | Links | 2026-12-15 20:48 UTC |
+| [Bing Webmaster Tools Rolls Out Temporary AI Preferences](https://www.seroundtable.com/bing-webmaster-tools-temporary-ai-preferences-42774.html) | Search Engine Roundtable | 190 | Links | 2026-12-15 20:48 UTC |
 | [Google Ads Rolls Out Four AI Max Updates This Week](https://www.seroundtable.com/google-ads-rolls-out-four-ai-max-updates-42773.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-15 17:35 UTC |
 | [Insights For Google Search Profiles Now Live Globally](https://www.seroundtable.com/insights-for-google-search-profiles-42772.html) | Search Engine Roundtable | 190 | General | 2026-12-15 17:25 UTC |
 | [Daily Search Forum Recap: December 15, 2026](https://www.seroundtable.com/recap-12-15-2026-42763.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-15 15:00 UTC |
@@ -21,8 +21,8 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 | [Similarweb: Search Engine Visits Stable With Average Page Views Up 5%](https://www.seroundtable.com/search-usage-report-42757.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-15 12:31 UTC |
 | [Bing Search Tests Sponsored Ads With Images Above, Below &amp; Right Of Ads](https://www.seroundtable.com/bing-sponsored-ads-images-above-below-right-42747.html) | Search Engine Roundtable | 190 | General | 2026-12-15 12:21 UTC |
 | [Google Updates Several Publisher Center Help Docs](https://www.seroundtable.com/google-updates-several-publisher-center-docs-42759.html) | Search Engine Roundtable | 190 | General | 2026-12-15 12:11 UTC |
-| [Google Job Search Spam &amp; Fraud](https://www.seroundtable.com/google-job-search-spam-42762.html) | Search Engine Roundtable | 190 | Indexing | 2026-12-15 01:50 UTC |
 | [Updated UGC Fresh Data Program eligibility criteria for forum and Q&amp;A platforms](https://developers.google.com/search/updates) | Google Search Central (docs updates) | 185 | AI Search | 2026-12-11 00:00 UTC |
+| [Google Job Search Spam &amp; Fraud](https://www.seroundtable.com/google-job-search-spam-42762.html) | Search Engine Roundtable | 170 | Indexing | 2026-12-15 01:50 UTC |
 | [Google Merchant Center To Turn On Automatic Image Improvements](https://www.seroundtable.com/google-merchant-center-automatic-image-improvements-42761.html) | Search Engine Roundtable | 170 | General | 2026-12-15 00:20 UTC |
 | [Google Ads To Update Healthcare &amp; Medical Advertising Policies For 2027](https://www.seroundtable.com/google-ads-updates-healthcare-policy-42760.html) | Search Engine Roundtable | 170 | General | 2026-12-14 23:15 UTC |
 | [Daily Search Forum Recap: December 14, 2026](https://www.seroundtable.com/recap-12-14-2026-42754.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-14 15:00 UTC |
