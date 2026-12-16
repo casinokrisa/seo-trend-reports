@@ -12,22 +12,22 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
+| [Google December 2026 Core Update Began Rolling Out Two Weeks Ago](https://www.seroundtable.com/google-december-2026-core-update-42666.html) | Search Engine Roundtable | 210 | AI Search | 2026-12-16 16:40 UTC |
 | [Daily Search Forum Recap: December 16, 2026](https://www.seroundtable.com/recap-12-16-2026-42779.html) | Search Engine Roundtable | 210 | AI Search | 2026-12-16 15:00 UTC |
 | [Google Brings Ads To AI Mode &amp; AI Overviews In Brazil &amp; Mexico](https://www.seroundtable.com/google-ads-ai-mode-overviews-brazil-mexico-42781.html) | Search Engine Roundtable | 210 | AI Search | 2026-12-16 14:25 UTC |
-| [Google Didn't Understand How SmartASS (Smart Ad Serving System) Worked](https://www.seroundtable.com/google-smartass-42770.html) | Search Engine Roundtable | 210 | AI Search | 2026-12-16 12:51 UTC |
-| [Google Ads Can Use Callouts, Site Names Or URLs As RSA Headlines](https://www.seroundtable.com/google-ads-callouts-site-names-urls-42775.html) | Search Engine Roundtable | 210 | AI Search | 2026-12-16 12:41 UTC |
-| [Google Merchant Center AI-Generated Short Titles Feature](https://www.seroundtable.com/google-merchant-center-auto-short-titles-feature-42771.html) | Search Engine Roundtable | 210 | AI Search | 2026-12-16 12:31 UTC |
-| [Google's Rajan Patel Confirms Improving Quality Of AI Overviews](https://www.seroundtable.com/google-confirms-improving-quality-of-ai-overviews-42776.html) | Search Engine Roundtable | 210 | AI Search | 2026-12-16 12:21 UTC |
-| [Google Google Shopping To Allow Users To Download Original Images &amp; Metadata](https://www.seroundtable.com/google-download-original-images-metadata-42769.html) | Search Engine Roundtable | 210 | General | 2026-12-16 12:11 UTC |
-| [Google Analytics Search Console Generative AI Report Now Live](https://www.seroundtable.com/google-analytics-search-console-generative-ai-report-live-42777.html) | Search Engine Roundtable | 210 | GSC | 2026-12-16 12:08 UTC |
+| [Google Didn't Understand How SmartASS (Smart Ad Serving System) Worked](https://www.seroundtable.com/google-smartass-42770.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-16 12:51 UTC |
+| [Google Ads Can Use Callouts, Site Names Or URLs As RSA Headlines](https://www.seroundtable.com/google-ads-callouts-site-names-urls-42775.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-16 12:41 UTC |
+| [Google Merchant Center AI-Generated Short Titles Feature](https://www.seroundtable.com/google-merchant-center-auto-short-titles-feature-42771.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-16 12:31 UTC |
+| [Google's Rajan Patel Confirms Improving Quality Of AI Overviews](https://www.seroundtable.com/google-confirms-improving-quality-of-ai-overviews-42776.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-16 12:21 UTC |
+| [Google Google Shopping To Allow Users To Download Original Images &amp; Metadata](https://www.seroundtable.com/google-download-original-images-metadata-42769.html) | Search Engine Roundtable | 190 | General | 2026-12-16 12:11 UTC |
+| [Google Analytics Search Console Generative AI Report Now Live](https://www.seroundtable.com/google-analytics-search-console-generative-ai-report-live-42777.html) | Search Engine Roundtable | 190 | GSC | 2026-12-16 12:08 UTC |
 | [Bing Webmaster Tools Rolls Out Temporary AI Preferences](https://www.seroundtable.com/bing-webmaster-tools-temporary-ai-preferences-42774.html) | Search Engine Roundtable | 190 | Links | 2026-12-15 20:48 UTC |
-| [Google Ads Rolls Out Four AI Max Updates This Week](https://www.seroundtable.com/google-ads-rolls-out-four-ai-max-updates-42773.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-15 17:35 UTC |
-| [Insights For Google Search Profiles Now Live Globally](https://www.seroundtable.com/insights-for-google-search-profiles-42772.html) | Search Engine Roundtable | 190 | General | 2026-12-15 17:25 UTC |
 | [Updated UGC Fresh Data Program eligibility criteria for forum and Q&amp;A platforms](https://developers.google.com/search/updates) | Google Search Central (docs updates) | 185 | AI Search | 2026-12-11 00:00 UTC |
+| [Google Ads Rolls Out Four AI Max Updates This Week](https://www.seroundtable.com/google-ads-rolls-out-four-ai-max-updates-42773.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-15 17:35 UTC |
+| [Insights For Google Search Profiles Now Live Globally](https://www.seroundtable.com/insights-for-google-search-profiles-42772.html) | Search Engine Roundtable | 170 | General | 2026-12-15 17:25 UTC |
 | [Daily Search Forum Recap: December 15, 2026](https://www.seroundtable.com/recap-12-15-2026-42763.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-15 15:00 UTC |
 | [Microsoft Advertising: Why Do You Want To See Copilot Ads Metrics Broken Out](https://www.seroundtable.com/microsoft-advertising-copilot-ads-broken-out-42755.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-15 12:51 UTC |
 | [Google Updates Connect Merchant Center Documentation](https://www.seroundtable.com/google-updates-connect-merchant-center-42758.html) | Search Engine Roundtable | 170 | Links | 2026-12-15 12:41 UTC |
-| [Similarweb: Search Engine Visits Stable With Average Page Views Up 5%](https://www.seroundtable.com/search-usage-report-42757.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-15 12:31 UTC |
 | [Google completes December 2026 spam update](https://www.semrush.com/blog/google-spam-update-december-2026/) | Semrush Blog | 110 | General | 2026-12-15 10:09 UTC |
 | [How to measure GEO success in 5 steps with Semrush](https://www.semrush.com/blog/measure-content-change-ai-visibility/) | Semrush Blog | 110 | AI Search | 2026-12-14 16:40 UTC |
 | [How to do an enterprise SEO audit with Semrush](https://www.semrush.com/blog/enterprise-seo-audit-with-semrush/) | Semrush Blog | 110 | Indexing | 2026-12-14 16:15 UTC |
