@@ -28,13 +28,16 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 | [Google Ads Rolls Out Four AI Max Updates This Week](https://www.seroundtable.com/google-ads-rolls-out-four-ai-max-updates-42773.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-15 17:35 UTC |
 | [Insights For Google Search Profiles Now Live Globally](https://www.seroundtable.com/insights-for-google-search-profiles-42772.html) | Search Engine Roundtable | 170 | General | 2026-12-15 17:25 UTC |
 | [Daily Search Forum Recap: December 15, 2026](https://www.seroundtable.com/recap-12-15-2026-42763.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-15 15:00 UTC |
+| [What is answer engine optimization (and how to do it)](https://www.semrush.com/blog/answer-engine-optimization/) | Semrush Blog | 150 | AI Search | 2026-12-17 09:59 UTC |
+| [LLM optimization (LLMO): Get AI to talk about your brand](https://www.semrush.com/blog/llm-optimization/) | Semrush Blog | 150 | AI Search | 2026-12-17 09:44 UTC |
+| [Why ChatGPT cites help docs (and how to make yours AI-ready)](https://www.semrush.com/blog/knowledge-base-ai-citations/) | Semrush Blog | 150 | AI Search | 2026-12-17 09:29 UTC |
+| [8 best AI SEO tools for 2027 (tested firsthand)](https://www.semrush.com/blog/best-ai-seo-tools/) | Semrush Blog | 150 | AI Search | 2026-12-17 09:10 UTC |
 | [Google completes December 2026 spam update](https://www.semrush.com/blog/google-spam-update-december-2026/) | Semrush Blog | 110 | General | 2026-12-15 10:09 UTC |
 | [How to measure GEO success in 5 steps with Semrush](https://www.semrush.com/blog/measure-content-change-ai-visibility/) | Semrush Blog | 110 | AI Search | 2026-12-14 16:40 UTC |
 | [How to do an enterprise SEO audit with Semrush](https://www.semrush.com/blog/enterprise-seo-audit-with-semrush/) | Semrush Blog | 110 | Indexing | 2026-12-14 16:15 UTC |
 | [Entity-based GEO strategy: Get AI to recognize your brand](https://www.semrush.com/blog/entity-based-geo-strategy/) | Semrush Blog | 110 | AI Search | 2026-12-14 11:37 UTC |
 | [Multi-country AI visibility monitoring: A 4-step guide](https://www.semrush.com/blog/multi-country-ai-visibility/) | Semrush Blog | 110 | AI Search | 2026-12-14 11:23 UTC |
-| [YouTube for AI search: How to get your videos cited](https://www.semrush.com/blog/youtube-for-ai-search/) | Semrush Blog | 110 | AI Search | 2026-12-14 09:41 UTC |
-| [Everything Old in SEO Is New Again](https://ahrefs.com/blog/everything-old-in-seo-is-new-again/) | Ahrefs Blog | 105 | Indexing | 2026-12-10 11:02 UTC |
+| [YouTube for AI search: How to get your videos cited](https://www.semrush.com/blog/youtube-for-ai-search/) | Semrush Blog | 95 | AI Search | 2026-12-14 09:41 UTC |
 | [Google Search Console API adds AI performance data](https://www.semrush.com/blog/search-console-api-ai-performance-data/) | Semrush Blog | 95 | GSC | 2026-12-11 15:10 UTC |
 | [5 ways to increase your website authority](https://www.semrush.com/blog/how-to-build-website-authority/) | Semrush Blog | 95 | Links | 2026-12-10 22:35 UTC |
 

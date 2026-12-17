@@ -29,7 +29,10 @@ Window: last 36 hours. Reddit is enriched with score/comments (best-effort).
 | [Google's Rajan Patel Confirms Improving Quality Of AI Overviews](https://www.seroundtable.com/google-confirms-improving-quality-of-ai-overviews-42776.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-16 12:21 UTC |
 | [Google Google Shopping To Allow Users To Download Original Images &amp; Metadata](https://www.seroundtable.com/google-download-original-images-metadata-42769.html) | Search Engine Roundtable | 190 | General | 2026-12-16 12:11 UTC |
 | [Google Analytics Search Console Generative AI Report Now Live](https://www.seroundtable.com/google-analytics-search-console-generative-ai-report-live-42777.html) | Search Engine Roundtable | 190 | GSC | 2026-12-16 12:08 UTC |
-| [Bing Webmaster Tools Rolls Out Temporary AI Preferences](https://www.seroundtable.com/bing-webmaster-tools-temporary-ai-preferences-42774.html) | Search Engine Roundtable | 170 | Links | 2026-12-15 20:48 UTC |
+| [What is answer engine optimization (and how to do it)](https://www.semrush.com/blog/answer-engine-optimization/) | Semrush Blog | 150 | AI Search | 2026-12-17 09:59 UTC |
+| [LLM optimization (LLMO): Get AI to talk about your brand](https://www.semrush.com/blog/llm-optimization/) | Semrush Blog | 150 | AI Search | 2026-12-17 09:44 UTC |
+| [Why ChatGPT cites help docs (and how to make yours AI-ready)](https://www.semrush.com/blog/knowledge-base-ai-citations/) | Semrush Blog | 150 | AI Search | 2026-12-17 09:29 UTC |
+| [8 best AI SEO tools for 2027 (tested firsthand)](https://www.semrush.com/blog/best-ai-seo-tools/) | Semrush Blog | 150 | AI Search | 2026-12-17 09:10 UTC |
 
 ## Notes for manual writing
 
