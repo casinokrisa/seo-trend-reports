@@ -18,14 +18,14 @@ Window: last 36 hours. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
-| [Daily Search Forum Recap: December 17, 2026](https://www.seroundtable.com/recap-12-17-2026-42787.html) | Search Engine Roundtable | 210 | AI Search | 2026-12-17 15:00 UTC |
+| [Daily Search Forum Recap: December 17, 2026](https://www.seroundtable.com/recap-12-17-2026-42787.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-17 15:00 UTC |
 | [Google To Publishers Losing Google Discover Traffic: Adapt...](https://www.seroundtable.com/google-to-publishers-adapt-42782.html) | Search Engine Roundtable | 190 | General | 2026-12-17 12:51 UTC |
 | [Google To Pay $1 Billion &amp; Will Allow Schools To Opt Out Of AI Search](https://www.seroundtable.com/google-ai-search-schools-42785.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-17 12:41 UTC |
 | [Google Merchant Center Shipping Advanced Cost Table Increased](https://www.seroundtable.com/google-merchant-center-shipping-advanced-cost-table-increases-42699.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-17 12:31 UTC |
 | [New Verified Listings May Take 30 Days To Show Consistently In Google Search](https://www.seroundtable.com/google-maps-listings-30-days-42780.html) | Search Engine Roundtable | 190 | Local SEO | 2026-12-17 12:21 UTC |
 | [Google May Not Immediately Delete Your Business Listing After You Remove It](https://www.seroundtable.com/google-business-profile-removal-42778.html) | Search Engine Roundtable | 190 | Local SEO | 2026-12-17 12:11 UTC |
-| [Google January 2027 Core Update Preannounced - Freshness, Longer Complex Queries](https://www.seroundtable.com/google-preannounces-january-2027-core-update-42786.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-16 23:10 UTC |
-| [Google Search Now Forcing Login After 30 Results - Breaking More Tools](https://www.seroundtable.com/google-search-login-30-results-42783.html) | Search Engine Roundtable | 190 | General | 2026-12-16 20:48 UTC |
+| [Google January 2027 Core Update Preannounced - Freshness, Longer Complex Queries](https://www.seroundtable.com/google-preannounces-january-2027-core-update-42786.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-16 23:10 UTC |
+| [Google Search Now Forcing Login After 30 Results - Breaking More Tools](https://www.seroundtable.com/google-search-login-30-results-42783.html) | Search Engine Roundtable | 170 | General | 2026-12-16 20:48 UTC |
 | [Google December 2026 Core Update Began Rolling Out Two Weeks Ago](https://www.seroundtable.com/google-december-2026-core-update-42666.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-16 16:40 UTC |
 | [Daily Search Forum Recap: December 16, 2026](https://www.seroundtable.com/recap-12-16-2026-42779.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-16 15:00 UTC |
 | [Google Brings Ads To AI Mode &amp; AI Overviews In Brazil &amp; Mexico](https://www.seroundtable.com/google-ads-ai-mode-overviews-brazil-mexico-42781.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-16 14:25 UTC |
