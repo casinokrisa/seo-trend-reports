@@ -12,8 +12,8 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
-| [Google January 2027 Core Update Preannounced - Freshness, Longer Complex Queries](https://www.seroundtable.com/google-preannounces-january-2027-core-update-42786.html) | Search Engine Roundtable | 210 | AI Search | 2026-12-16 23:10 UTC |
-| [Google Search Now Forcing Login After 30 Results - Breaking More Tools](https://www.seroundtable.com/google-search-login-30-results-42783.html) | Search Engine Roundtable | 210 | General | 2026-12-16 20:48 UTC |
+| [Google January 2027 Core Update Preannounced - Freshness, Longer Complex Queries](https://www.seroundtable.com/google-preannounces-january-2027-core-update-42786.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-16 23:10 UTC |
+| [Google Search Now Forcing Login After 30 Results - Breaking More Tools](https://www.seroundtable.com/google-search-login-30-results-42783.html) | Search Engine Roundtable | 190 | General | 2026-12-16 20:48 UTC |
 | [Google December 2026 Core Update Began Rolling Out Two Weeks Ago](https://www.seroundtable.com/google-december-2026-core-update-42666.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-16 16:40 UTC |
 | [Daily Search Forum Recap: December 16, 2026](https://www.seroundtable.com/recap-12-16-2026-42779.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-16 15:00 UTC |
 | [Google Brings Ads To AI Mode &amp; AI Overviews In Brazil &amp; Mexico](https://www.seroundtable.com/google-ads-ai-mode-overviews-brazil-mexico-42781.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-16 14:25 UTC |

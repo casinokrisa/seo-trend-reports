@@ -18,8 +18,8 @@ Window: last 36 hours. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
-| [Google January 2027 Core Update Preannounced - Freshness, Longer Complex Queries](https://www.seroundtable.com/google-preannounces-january-2027-core-update-42786.html) | Search Engine Roundtable | 210 | AI Search | 2026-12-16 23:10 UTC |
-| [Google Search Now Forcing Login After 30 Results - Breaking More Tools](https://www.seroundtable.com/google-search-login-30-results-42783.html) | Search Engine Roundtable | 210 | General | 2026-12-16 20:48 UTC |
+| [Google January 2027 Core Update Preannounced - Freshness, Longer Complex Queries](https://www.seroundtable.com/google-preannounces-january-2027-core-update-42786.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-16 23:10 UTC |
+| [Google Search Now Forcing Login After 30 Results - Breaking More Tools](https://www.seroundtable.com/google-search-login-30-results-42783.html) | Search Engine Roundtable | 190 | General | 2026-12-16 20:48 UTC |
 | [Google December 2026 Core Update Began Rolling Out Two Weeks Ago](https://www.seroundtable.com/google-december-2026-core-update-42666.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-16 16:40 UTC |
 | [Daily Search Forum Recap: December 16, 2026](https://www.seroundtable.com/recap-12-16-2026-42779.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-16 15:00 UTC |
 | [Google Brings Ads To AI Mode &amp; AI Overviews In Brazil &amp; Mexico](https://www.seroundtable.com/google-ads-ai-mode-overviews-brazil-mexico-42781.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-16 14:25 UTC |
@@ -30,9 +30,6 @@ Window: last 36 hours. Reddit is enriched with score/comments (best-effort).
 | [Google Google Shopping To Allow Users To Download Original Images &amp; Metadata](https://www.seroundtable.com/google-download-original-images-metadata-42769.html) | Search Engine Roundtable | 190 | General | 2026-12-16 12:11 UTC |
 | [Google Analytics Search Console Generative AI Report Now Live](https://www.seroundtable.com/google-analytics-search-console-generative-ai-report-live-42777.html) | Search Engine Roundtable | 190 | GSC | 2026-12-16 12:08 UTC |
 | [Bing Webmaster Tools Rolls Out Temporary AI Preferences](https://www.seroundtable.com/bing-webmaster-tools-temporary-ai-preferences-42774.html) | Search Engine Roundtable | 170 | Links | 2026-12-15 20:48 UTC |
-| [Google Ads Rolls Out Four AI Max Updates This Week](https://www.seroundtable.com/google-ads-rolls-out-four-ai-max-updates-42773.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-15 17:35 UTC |
-| [Insights For Google Search Profiles Now Live Globally](https://www.seroundtable.com/insights-for-google-search-profiles-42772.html) | Search Engine Roundtable | 170 | General | 2026-12-15 17:25 UTC |
-| [Daily Search Forum Recap: December 15, 2026](https://www.seroundtable.com/recap-12-15-2026-42763.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-15 15:00 UTC |
 
 ## Notes for manual writing
 
