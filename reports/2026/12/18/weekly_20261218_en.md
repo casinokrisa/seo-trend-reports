@@ -13,16 +13,16 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
 | [Gemini Helium Now On Google AI Mode For Subscribers](https://www.seroundtable.com/google-ai-mode-gemini-helium-42798.html) | Search Engine Roundtable | 210 | AI Search | 2026-12-18 16:45 UTC |
-| [Google Christmas Search Makes You Into A Unique Porcelain Keepsake](https://www.seroundtable.com/google-search-christmas-porcelain-keepsake-42796.html) | Search Engine Roundtable | 210 | AI Search | 2026-12-18 15:10 UTC |
-| [Daily Search Forum Recap: December 18, 2026](https://www.seroundtable.com/recap-12-18-2026-42793.html) | Search Engine Roundtable | 210 | AI Search | 2026-12-18 15:00 UTC |
-| [Martin Splitt Leaves Google After 8 Years After Not Feeling At Home Anymore](https://www.seroundtable.com/martin-splitt-leaves-google-42794.html) | Search Engine Roundtable | 210 | AI Search | 2026-12-18 14:15 UTC |
-| [Search News Buzz Video Recap: Google December Core Update Surprise, Preannounced January Core Update, Google Hits Scrapers On Page Four...](https://www.seroundtable.com/video-12-18-2026-42789.html) | Search Engine Roundtable | 210 | General | 2026-12-18 13:01 UTC |
-| [Google Search Product Details With How To Style Section](https://www.seroundtable.com/google-search-products-how-to-style-section-42791.html) | Search Engine Roundtable | 210 | AI Search | 2026-12-18 12:51 UTC |
-| [Google Ads Updates Location Groups &amp; GBP Link Filtering Doc](https://www.seroundtable.com/google-ads-updates-location-groups-gbp-link-filtering-42700.html) | Search Engine Roundtable | 210 | Local SEO | 2026-12-18 12:41 UTC |
-| [Google Abruptly Drops Lawsuit Against SerpApi After Multiple Court Setbacks](https://www.seroundtable.com/google-drops-lawsuit-against-serpapi-42792.html) | Search Engine Roundtable | 210 | AI Search | 2026-12-18 12:33 UTC |
-| [Google Business Profiles Reviews API v1 Alpha](https://www.seroundtable.com/google-business-profiles-reviews-api-v1alpha-42790.html) | Search Engine Roundtable | 210 | Local SEO | 2026-12-18 12:31 UTC |
-| [Google AI Mode Tests Time Stamping Queries](https://www.seroundtable.com/google-ai-mode-time-stamping-42748.html) | Search Engine Roundtable | 210 | AI Search | 2026-12-18 12:21 UTC |
-| [Google Business Profiles Logos Near Order Online Links](https://www.seroundtable.com/google-local-order-online-logo-links-42788.html) | Search Engine Roundtable | 210 | Local SEO | 2026-12-18 12:11 UTC |
+| [Google Christmas Search Makes You Into A Unique Porcelain Keepsake](https://www.seroundtable.com/google-search-christmas-porcelain-keepsake-42796.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-18 15:10 UTC |
+| [Daily Search Forum Recap: December 18, 2026](https://www.seroundtable.com/recap-12-18-2026-42793.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-18 15:00 UTC |
+| [Martin Splitt Leaves Google After 8 Years After Not Feeling At Home Anymore](https://www.seroundtable.com/martin-splitt-leaves-google-42794.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-18 14:15 UTC |
+| [Search News Buzz Video Recap: Google December Core Update Surprise, Preannounced January Core Update, Google Hits Scrapers On Page Four...](https://www.seroundtable.com/video-12-18-2026-42789.html) | Search Engine Roundtable | 190 | General | 2026-12-18 13:01 UTC |
+| [Google Search Product Details With How To Style Section](https://www.seroundtable.com/google-search-products-how-to-style-section-42791.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-18 12:51 UTC |
+| [Google Ads Updates Location Groups &amp; GBP Link Filtering Doc](https://www.seroundtable.com/google-ads-updates-location-groups-gbp-link-filtering-42700.html) | Search Engine Roundtable | 190 | Local SEO | 2026-12-18 12:41 UTC |
+| [Google Abruptly Drops Lawsuit Against SerpApi After Multiple Court Setbacks](https://www.seroundtable.com/google-drops-lawsuit-against-serpapi-42792.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-18 12:33 UTC |
+| [Google Business Profiles Reviews API v1 Alpha](https://www.seroundtable.com/google-business-profiles-reviews-api-v1alpha-42790.html) | Search Engine Roundtable | 190 | Local SEO | 2026-12-18 12:31 UTC |
+| [Google AI Mode Tests Time Stamping Queries](https://www.seroundtable.com/google-ai-mode-time-stamping-42748.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-18 12:21 UTC |
+| [Google Business Profiles Logos Near Order Online Links](https://www.seroundtable.com/google-local-order-online-logo-links-42788.html) | Search Engine Roundtable | 190 | Local SEO | 2026-12-18 12:11 UTC |
 | [Google December 2026 Core Update Has Completed Rolling Out](https://www.seroundtable.com/google-december-2026-core-update-done-42784.html) | Search Engine Roundtable | 190 | General | 2026-12-18 10:35 UTC |
 | [Daily Search Forum Recap: December 17, 2026](https://www.seroundtable.com/recap-12-17-2026-42787.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-17 15:00 UTC |
 | [Google To Publishers Losing Google Discover Traffic: Adapt...](https://www.seroundtable.com/google-to-publishers-adapt-42782.html) | Search Engine Roundtable | 170 | General | 2026-12-17 12:51 UTC |
