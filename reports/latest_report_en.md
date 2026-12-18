@@ -25,13 +25,12 @@ Window: last 36 hours. Reddit is enriched with score/comments (best-effort).
 | [New Verified Listings May Take 30 Days To Show Consistently In Google Search](https://www.seroundtable.com/google-maps-listings-30-days-42780.html) | Search Engine Roundtable | 190 | Local SEO | 2026-12-17 12:21 UTC |
 | [Google May Not Immediately Delete Your Business Listing After You Remove It](https://www.seroundtable.com/google-business-profile-removal-42778.html) | Search Engine Roundtable | 190 | Local SEO | 2026-12-17 12:11 UTC |
 | [Google January 2027 Core Update Preannounced - Freshness, Longer Complex Queries](https://www.seroundtable.com/google-preannounces-january-2027-core-update-42786.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-16 23:10 UTC |
-| [Google Search Now Forcing Login After 30 Results - Breaking More Tools](https://www.seroundtable.com/google-search-login-30-results-42783.html) | Search Engine Roundtable | 170 | General | 2026-12-16 20:48 UTC |
 | [7 Ways to Reverse Engineer Any Company’s Marketing (Traffic Explorer Use Cases)](https://ahrefs.com/blog/traffic-explorer-use-cases/) | Ahrefs Blog | 140 | AI Search | 2026-12-17 12:05 UTC |
-| [Create an AI Brand Visibility Report [+ Template]](https://www.semrush.com/blog/create-ai-seo-search-marketing-report/) | Semrush Blog | 130 | AI Search | 2026-12-17 10:24 UTC |
-| [What is answer engine optimization (and how to do it)](https://www.semrush.com/blog/answer-engine-optimization/) | Semrush Blog | 130 | AI Search | 2026-12-17 09:59 UTC |
-| [LLM optimization (LLMO): Get AI to talk about your brand](https://www.semrush.com/blog/llm-optimization/) | Semrush Blog | 130 | AI Search | 2026-12-17 09:44 UTC |
-| [Why ChatGPT cites help docs (and how to make yours AI-ready)](https://www.semrush.com/blog/knowledge-base-ai-citations/) | Semrush Blog | 130 | AI Search | 2026-12-17 09:29 UTC |
-| [8 best AI SEO tools for 2027 (tested firsthand)](https://www.semrush.com/blog/best-ai-seo-tools/) | Semrush Blog | 130 | AI Search | 2026-12-17 09:10 UTC |
+| [Create an AI Brand Visibility Report [+ Template]](https://www.semrush.com/blog/create-ai-seo-search-marketing-report/) | Semrush Blog | 110 | AI Search | 2026-12-17 10:24 UTC |
+| [What is answer engine optimization (and how to do it)](https://www.semrush.com/blog/answer-engine-optimization/) | Semrush Blog | 110 | AI Search | 2026-12-17 09:59 UTC |
+| [LLM optimization (LLMO): Get AI to talk about your brand](https://www.semrush.com/blog/llm-optimization/) | Semrush Blog | 110 | AI Search | 2026-12-17 09:44 UTC |
+| [Why ChatGPT cites help docs (and how to make yours AI-ready)](https://www.semrush.com/blog/knowledge-base-ai-citations/) | Semrush Blog | 110 | AI Search | 2026-12-17 09:29 UTC |
+| [8 best AI SEO tools for 2027 (tested firsthand)](https://www.semrush.com/blog/best-ai-seo-tools/) | Semrush Blog | 110 | AI Search | 2026-12-17 09:10 UTC |
 
 ## Notes for manual writing
 
