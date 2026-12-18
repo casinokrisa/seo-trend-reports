@@ -1,4 +1,4 @@
-# SEO Weekly Trend Report - 2026-12-17
+# SEO Weekly Trend Report - 2026-12-18
 
 ## Weekly trending posts
 
@@ -18,7 +18,6 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 | [Google Merchant Center Shipping Advanced Cost Table Increased](https://www.seroundtable.com/google-merchant-center-shipping-advanced-cost-table-increases-42699.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-17 12:31 UTC |
 | [New Verified Listings May Take 30 Days To Show Consistently In Google Search](https://www.seroundtable.com/google-maps-listings-30-days-42780.html) | Search Engine Roundtable | 190 | Local SEO | 2026-12-17 12:21 UTC |
 | [Google May Not Immediately Delete Your Business Listing After You Remove It](https://www.seroundtable.com/google-business-profile-removal-42778.html) | Search Engine Roundtable | 190 | Local SEO | 2026-12-17 12:11 UTC |
-| [Updated UGC Fresh Data Program eligibility criteria for forum and Q&amp;A platforms](https://developers.google.com/search/updates) | Google Search Central (docs updates) | 185 | AI Search | 2026-12-11 00:00 UTC |
 | [Google January 2027 Core Update Preannounced - Freshness, Longer Complex Queries](https://www.seroundtable.com/google-preannounces-january-2027-core-update-42786.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-16 23:10 UTC |
 | [Google Search Now Forcing Login After 30 Results - Breaking More Tools](https://www.seroundtable.com/google-search-login-30-results-42783.html) | Search Engine Roundtable | 170 | General | 2026-12-16 20:48 UTC |
 | [Google December 2026 Core Update Began Rolling Out Two Weeks Ago](https://www.seroundtable.com/google-december-2026-core-update-42666.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-16 16:40 UTC |
