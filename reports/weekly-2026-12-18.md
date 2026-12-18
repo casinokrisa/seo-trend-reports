@@ -12,6 +12,7 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
+| [Google December 2026 Core Update Has Completed Rolling Out](https://www.seroundtable.com/google-december-2026-core-update-done-42784.html) | Search Engine Roundtable | 210 | General | 2026-12-18 10:35 UTC |
 | [Daily Search Forum Recap: December 17, 2026](https://www.seroundtable.com/recap-12-17-2026-42787.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-17 15:00 UTC |
 | [Google To Publishers Losing Google Discover Traffic: Adapt...](https://www.seroundtable.com/google-to-publishers-adapt-42782.html) | Search Engine Roundtable | 190 | General | 2026-12-17 12:51 UTC |
 | [Google To Pay $1 Billion &amp; Will Allow Schools To Opt Out Of AI Search](https://www.seroundtable.com/google-ai-search-schools-42785.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-17 12:41 UTC |
@@ -26,7 +27,6 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 | [Google Didn't Understand How SmartASS (Smart Ad Serving System) Worked](https://www.seroundtable.com/google-smartass-42770.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-16 12:51 UTC |
 | [Google Ads Can Use Callouts, Site Names Or URLs As RSA Headlines](https://www.seroundtable.com/google-ads-callouts-site-names-urls-42775.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-16 12:41 UTC |
 | [Google Merchant Center AI-Generated Short Titles Feature](https://www.seroundtable.com/google-merchant-center-auto-short-titles-feature-42771.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-16 12:31 UTC |
-| [Google's Rajan Patel Confirms Improving Quality Of AI Overviews](https://www.seroundtable.com/google-confirms-improving-quality-of-ai-overviews-42776.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-16 12:21 UTC |
 | [7 Ways to Reverse Engineer Any Company’s Marketing (Traffic Explorer Use Cases)](https://ahrefs.com/blog/traffic-explorer-use-cases/) | Ahrefs Blog | 140 | AI Search | 2026-12-17 12:05 UTC |
 | [Create an AI Brand Visibility Report [+ Template]](https://www.semrush.com/blog/create-ai-seo-search-marketing-report/) | Semrush Blog | 110 | AI Search | 2026-12-17 10:24 UTC |
 | [What is answer engine optimization (and how to do it)](https://www.semrush.com/blog/answer-engine-optimization/) | Semrush Blog | 110 | AI Search | 2026-12-17 09:59 UTC |
