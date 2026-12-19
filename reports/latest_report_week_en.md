@@ -1,4 +1,4 @@
-# SEO Weekly Trend Report - 2026-12-18
+# SEO Weekly Trend Report - 2026-12-19
 
 ## Weekly trending posts
 
@@ -12,7 +12,7 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
-| [Gemini Helium Now On Google AI Mode For Subscribers](https://www.seroundtable.com/google-ai-mode-gemini-helium-42798.html) | Search Engine Roundtable | 210 | AI Search | 2026-12-18 16:45 UTC |
+| [Gemini Helium Now On Google AI Mode For Subscribers](https://www.seroundtable.com/google-ai-mode-gemini-helium-42798.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-18 16:45 UTC |
 | [Google Christmas Search Makes You Into A Unique Porcelain Keepsake](https://www.seroundtable.com/google-search-christmas-porcelain-keepsake-42796.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-18 15:10 UTC |
 | [Daily Search Forum Recap: December 18, 2026](https://www.seroundtable.com/recap-12-18-2026-42793.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-18 15:00 UTC |
 | [Martin Splitt Leaves Google After 8 Years After Not Feeling At Home Anymore](https://www.seroundtable.com/martin-splitt-leaves-google-42794.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-18 14:15 UTC |
