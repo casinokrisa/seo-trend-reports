@@ -30,7 +30,6 @@ Window: last 36 hours. Reddit is enriched with score/comments (best-effort).
 | [Google AI Mode Tests Time Stamping Queries](https://www.seroundtable.com/google-ai-mode-time-stamping-42748.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-18 12:21 UTC |
 | [Google Business Profiles Logos Near Order Online Links](https://www.seroundtable.com/google-local-order-online-logo-links-42788.html) | Search Engine Roundtable | 190 | Local SEO | 2026-12-18 12:11 UTC |
 | [Google December 2026 Core Update Has Completed Rolling Out](https://www.seroundtable.com/google-december-2026-core-update-done-42784.html) | Search Engine Roundtable | 190 | General | 2026-12-18 10:35 UTC |
-| [Daily Search Forum Recap: December 17, 2026](https://www.seroundtable.com/recap-12-17-2026-42787.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-17 15:00 UTC |
 
 ## Notes for manual writing
 
