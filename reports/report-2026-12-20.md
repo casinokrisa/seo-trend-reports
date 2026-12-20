@@ -18,7 +18,7 @@ Window: last 36 hours. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
-| _No site items in window_ |  |  |  |  |
+| [Google Confirms: Far Fewer People Click Through To See The Source](https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html) | Search Engine Roundtable | 210 | AI Search | 2026-12-20 19:02 UTC |
 
 ## Notes for manual writing
 

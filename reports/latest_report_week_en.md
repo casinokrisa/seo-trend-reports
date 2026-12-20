@@ -12,6 +12,7 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
+| [Google Confirms: Far Fewer People Click Through To See The Source](https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html) | Search Engine Roundtable | 210 | AI Search | 2026-12-20 19:02 UTC |
 | [Gemini Helium Now On Google AI Mode For Subscribers](https://www.seroundtable.com/google-ai-mode-gemini-helium-42798.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-18 16:45 UTC |
 | [Google Christmas Search Makes You Into A Unique Porcelain Keepsake](https://www.seroundtable.com/google-search-christmas-porcelain-keepsake-42796.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-18 15:10 UTC |
 | [Daily Search Forum Recap: December 18, 2026](https://www.seroundtable.com/recap-12-18-2026-42793.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-18 15:00 UTC |
@@ -26,7 +27,6 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 | [Google December 2026 Core Update Has Completed Rolling Out](https://www.seroundtable.com/google-december-2026-core-update-done-42784.html) | Search Engine Roundtable | 170 | General | 2026-12-18 10:35 UTC |
 | [Daily Search Forum Recap: December 17, 2026](https://www.seroundtable.com/recap-12-17-2026-42787.html) | Search Engine Roundtable | 155 | AI Search | 2026-12-17 15:00 UTC |
 | [Google To Publishers Losing Google Discover Traffic: Adapt...](https://www.seroundtable.com/google-to-publishers-adapt-42782.html) | Search Engine Roundtable | 155 | General | 2026-12-17 12:51 UTC |
-| [Google To Pay $1 Billion &amp; Will Allow Schools To Opt Out Of AI Search](https://www.seroundtable.com/google-ai-search-schools-42785.html) | Search Engine Roundtable | 155 | AI Search | 2026-12-17 12:41 UTC |
 | [7 Ways to Reverse Engineer Any Company’s Marketing (Traffic Explorer Use Cases)](https://ahrefs.com/blog/traffic-explorer-use-cases/) | Ahrefs Blog | 105 | AI Search | 2026-12-17 12:05 UTC |
 | [Create an AI Brand Visibility Report [+ Template]](https://www.semrush.com/blog/create-ai-seo-search-marketing-report/) | Semrush Blog | 95 | AI Search | 2026-12-17 10:24 UTC |
 | [What is answer engine optimization (and how to do it)](https://www.semrush.com/blog/answer-engine-optimization/) | Semrush Blog | 95 | AI Search | 2026-12-17 09:59 UTC |
