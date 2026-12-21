@@ -12,21 +12,22 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
-| [Google Business Profiles: Age-Restricted Businesses Require Storefronts](https://www.seroundtable.com/google-age-restricted-businesses-require-storefronts-42797.html) | Search Engine Roundtable | 210 | Local SEO | 2026-12-21 12:11 UTC |
-| [Commerce Audiences Policy Update - January 18](https://www.seroundtable.com/commerce-audiences-policy-update-42800.html) | Search Engine Roundtable | 210 | AI Search | 2026-12-21 12:05 UTC |
+| [Google Trends Now Works In Ask Advisor](https://www.seroundtable.com/google-trends-now-in-ask-advisor-42814.html) | Search Engine Roundtable | 210 | AI Search | 2026-12-21 17:25 UTC |
+| [Google Search Santa Tracker Live For Christmas](https://www.seroundtable.com/google-santa-tracker-christmas-42812.html) | Search Engine Roundtable | 210 | AI Search | 2026-12-21 15:42 UTC |
+| [Daily Search Forum Recap: December 21, 2026](https://www.seroundtable.com/recap-12-21-2026-42807.html) | Search Engine Roundtable | 210 | AI Search | 2026-12-21 15:00 UTC |
+| [Google Posts Confusing Advice On Markdown Files &amp; llms.txt](https://www.seroundtable.com/google-markdown-files-llms-txt-42805.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-21 12:51 UTC |
+| [Google Once Again Blames Web Content For Race Based AI Overview Response](https://www.seroundtable.com/google-racist-ai-overview-42806.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-21 12:41 UTC |
+| [Google To Update AI Mode Previous Thread Detection System](https://www.seroundtable.com/google-ai-mode-previous-threads-42808.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-21 12:31 UTC |
+| [Google Search Console Filters Out Many Spam-Generated 404 Pages](https://www.seroundtable.com/google-search-console-filters-out-spammy-404-pages-42795.html) | Search Engine Roundtable | 190 | GSC | 2026-12-21 12:21 UTC |
+| [Google Business Profiles: Age-Restricted Businesses Require Storefronts](https://www.seroundtable.com/google-age-restricted-businesses-require-storefronts-42797.html) | Search Engine Roundtable | 190 | Local SEO | 2026-12-21 12:11 UTC |
+| [Commerce Audiences Policy Update - January 18](https://www.seroundtable.com/commerce-audiences-policy-update-42800.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-21 12:05 UTC |
 | [Google Confirms: Far Fewer People Click Through To See The Source](https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-20 19:02 UTC |
-| [Gemini Helium Now On Google AI Mode For Subscribers](https://www.seroundtable.com/google-ai-mode-gemini-helium-42798.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-18 16:45 UTC |
-| [Google Christmas Search Makes You Into A Unique Porcelain Keepsake](https://www.seroundtable.com/google-search-christmas-porcelain-keepsake-42796.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-18 15:10 UTC |
-| [Daily Search Forum Recap: December 18, 2026](https://www.seroundtable.com/recap-12-18-2026-42793.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-18 15:00 UTC |
-| [Martin Splitt Leaves Google After 8 Years After Not Feeling At Home Anymore](https://www.seroundtable.com/martin-splitt-leaves-google-42794.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-18 14:15 UTC |
-| [Search News Buzz Video Recap: Google December Core Update Surprise, Preannounced January Core Update, Google Hits Scrapers On Page Four...](https://www.seroundtable.com/video-12-18-2026-42789.html) | Search Engine Roundtable | 170 | General | 2026-12-18 13:01 UTC |
-| [Google Search Product Details With How To Style Section](https://www.seroundtable.com/google-search-products-how-to-style-section-42791.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-18 12:51 UTC |
-| [Google Ads Updates Location Groups &amp; GBP Link Filtering Doc](https://www.seroundtable.com/google-ads-updates-location-groups-gbp-link-filtering-42700.html) | Search Engine Roundtable | 170 | Local SEO | 2026-12-18 12:41 UTC |
-| [Google Abruptly Drops Lawsuit Against SerpApi After Multiple Court Setbacks](https://www.seroundtable.com/google-drops-lawsuit-against-serpapi-42792.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-18 12:33 UTC |
-| [Google Business Profiles Reviews API v1 Alpha](https://www.seroundtable.com/google-business-profiles-reviews-api-v1alpha-42790.html) | Search Engine Roundtable | 170 | Local SEO | 2026-12-18 12:31 UTC |
-| [Google AI Mode Tests Time Stamping Queries](https://www.seroundtable.com/google-ai-mode-time-stamping-42748.html) | Search Engine Roundtable | 155 | AI Search | 2026-12-18 12:21 UTC |
-| [Google Business Profiles Logos Near Order Online Links](https://www.seroundtable.com/google-local-order-online-logo-links-42788.html) | Search Engine Roundtable | 155 | Local SEO | 2026-12-18 12:11 UTC |
-| [Google December 2026 Core Update Has Completed Rolling Out](https://www.seroundtable.com/google-december-2026-core-update-done-42784.html) | Search Engine Roundtable | 155 | General | 2026-12-18 10:35 UTC |
+| [Gemini Helium Now On Google AI Mode For Subscribers](https://www.seroundtable.com/google-ai-mode-gemini-helium-42798.html) | Search Engine Roundtable | 155 | AI Search | 2026-12-18 16:45 UTC |
+| [Google Christmas Search Makes You Into A Unique Porcelain Keepsake](https://www.seroundtable.com/google-search-christmas-porcelain-keepsake-42796.html) | Search Engine Roundtable | 155 | AI Search | 2026-12-18 15:10 UTC |
+| [Daily Search Forum Recap: December 18, 2026](https://www.seroundtable.com/recap-12-18-2026-42793.html) | Search Engine Roundtable | 155 | AI Search | 2026-12-18 15:00 UTC |
+| [Martin Splitt Leaves Google After 8 Years After Not Feeling At Home Anymore](https://www.seroundtable.com/martin-splitt-leaves-google-42794.html) | Search Engine Roundtable | 155 | AI Search | 2026-12-18 14:15 UTC |
+| [Search News Buzz Video Recap: Google December Core Update Surprise, Preannounced January Core Update, Google Hits Scrapers On Page Four...](https://www.seroundtable.com/video-12-18-2026-42789.html) | Search Engine Roundtable | 155 | General | 2026-12-18 13:01 UTC |
+| [Find the top AI-cited sources in your market with Semrush [New feature]](https://www.semrush.com/blog/find-top-ai-cited-sources-in-your-market-sources-overview/) | Semrush Blog | 150 | AI Search | 2026-12-21 13:28 UTC |
 | [7 Ways to Reverse Engineer Any Company’s Marketing (Traffic Explorer Use Cases)](https://ahrefs.com/blog/traffic-explorer-use-cases/) | Ahrefs Blog | 105 | AI Search | 2026-12-17 12:05 UTC |
 | [Create an AI Brand Visibility Report [+ Template]](https://www.semrush.com/blog/create-ai-seo-search-marketing-report/) | Semrush Blog | 95 | AI Search | 2026-12-17 10:24 UTC |
 | [What is answer engine optimization (and how to do it)](https://www.semrush.com/blog/answer-engine-optimization/) | Semrush Blog | 95 | AI Search | 2026-12-17 09:59 UTC |
@@ -34,8 +35,6 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 | [Why ChatGPT cites help docs (and how to make yours AI-ready)](https://www.semrush.com/blog/knowledge-base-ai-citations/) | Semrush Blog | 95 | AI Search | 2026-12-17 09:29 UTC |
 | [8 best AI SEO tools for 2027 (tested firsthand)](https://www.semrush.com/blog/best-ai-seo-tools/) | Semrush Blog | 95 | AI Search | 2026-12-17 09:10 UTC |
 | [Google completes December 2026 spam update](https://www.semrush.com/blog/google-spam-update-december-2026/) | Semrush Blog | 95 | General | 2026-12-15 10:09 UTC |
-| [How to measure GEO success in 5 steps with Semrush](https://www.semrush.com/blog/measure-content-change-ai-visibility/) | Semrush Blog | 95 | AI Search | 2026-12-14 16:40 UTC |
-| [How to do an enterprise SEO audit with Semrush](https://www.semrush.com/blog/enterprise-seo-audit-with-semrush/) | Semrush Blog | 95 | Indexing | 2026-12-14 16:15 UTC |
 
 ## Notes
 
