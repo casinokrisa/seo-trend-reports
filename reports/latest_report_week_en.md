@@ -1,4 +1,4 @@
-# SEO Weekly Trend Report - 2026-12-20
+# SEO Weekly Trend Report - 2026-12-21
 
 ## Weekly trending posts
 
@@ -12,7 +12,7 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
-| [Google Confirms: Far Fewer People Click Through To See The Source](https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html) | Search Engine Roundtable | 210 | AI Search | 2026-12-20 19:02 UTC |
+| [Google Confirms: Far Fewer People Click Through To See The Source](https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-20 19:02 UTC |
 | [Gemini Helium Now On Google AI Mode For Subscribers](https://www.seroundtable.com/google-ai-mode-gemini-helium-42798.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-18 16:45 UTC |
 | [Google Christmas Search Makes You Into A Unique Porcelain Keepsake](https://www.seroundtable.com/google-search-christmas-porcelain-keepsake-42796.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-18 15:10 UTC |
 | [Daily Search Forum Recap: December 18, 2026](https://www.seroundtable.com/recap-12-18-2026-42793.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-18 15:00 UTC |
