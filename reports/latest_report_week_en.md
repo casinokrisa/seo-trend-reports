@@ -20,8 +20,8 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 | [Google Once Again Blames Web Content For Race Based AI Overview Response](https://www.seroundtable.com/google-racist-ai-overview-42806.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-21 12:41 UTC |
 | [Google To Update AI Mode Previous Thread Detection System](https://www.seroundtable.com/google-ai-mode-previous-threads-42808.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-21 12:31 UTC |
 | [Google Search Console Filters Out Many Spam-Generated 404 Pages](https://www.seroundtable.com/google-search-console-filters-out-spammy-404-pages-42795.html) | Search Engine Roundtable | 190 | GSC | 2026-12-21 12:21 UTC |
-| [Google Business Profiles: Age-Restricted Businesses Require Storefronts](https://www.seroundtable.com/google-age-restricted-businesses-require-storefronts-42797.html) | Search Engine Roundtable | 190 | Local SEO | 2026-12-21 12:11 UTC |
-| [Commerce Audiences Policy Update - January 18](https://www.seroundtable.com/commerce-audiences-policy-update-42800.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-21 12:05 UTC |
+| [Google Business Profiles: Age-Restricted Businesses Require Storefronts](https://www.seroundtable.com/google-age-restricted-businesses-require-storefronts-42797.html) | Search Engine Roundtable | 170 | Local SEO | 2026-12-21 12:11 UTC |
+| [Commerce Audiences Policy Update - January 18](https://www.seroundtable.com/commerce-audiences-policy-update-42800.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-21 12:05 UTC |
 | [Google Confirms: Far Fewer People Click Through To See The Source](https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-20 19:02 UTC |
 | [Gemini Helium Now On Google AI Mode For Subscribers](https://www.seroundtable.com/google-ai-mode-gemini-helium-42798.html) | Search Engine Roundtable | 155 | AI Search | 2026-12-18 16:45 UTC |
 | [Google Christmas Search Makes You Into A Unique Porcelain Keepsake](https://www.seroundtable.com/google-search-christmas-porcelain-keepsake-42796.html) | Search Engine Roundtable | 155 | AI Search | 2026-12-18 15:10 UTC |
@@ -34,7 +34,6 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 | [LLM optimization (LLMO): Get AI to talk about your brand](https://www.semrush.com/blog/llm-optimization/) | Semrush Blog | 95 | AI Search | 2026-12-17 09:44 UTC |
 | [Why ChatGPT cites help docs (and how to make yours AI-ready)](https://www.semrush.com/blog/knowledge-base-ai-citations/) | Semrush Blog | 95 | AI Search | 2026-12-17 09:29 UTC |
 | [8 best AI SEO tools for 2027 (tested firsthand)](https://www.semrush.com/blog/best-ai-seo-tools/) | Semrush Blog | 95 | AI Search | 2026-12-17 09:10 UTC |
-| [Google completes December 2026 spam update](https://www.semrush.com/blog/google-spam-update-december-2026/) | Semrush Blog | 95 | General | 2026-12-15 10:09 UTC |
 
 ## Notes
 

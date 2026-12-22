@@ -26,8 +26,8 @@ Window: last 36 hours. Reddit is enriched with score/comments (best-effort).
 | [Google Once Again Blames Web Content For Race Based AI Overview Response](https://www.seroundtable.com/google-racist-ai-overview-42806.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-21 12:41 UTC |
 | [Google To Update AI Mode Previous Thread Detection System](https://www.seroundtable.com/google-ai-mode-previous-threads-42808.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-21 12:31 UTC |
 | [Google Search Console Filters Out Many Spam-Generated 404 Pages](https://www.seroundtable.com/google-search-console-filters-out-spammy-404-pages-42795.html) | Search Engine Roundtable | 190 | GSC | 2026-12-21 12:21 UTC |
-| [Google Business Profiles: Age-Restricted Businesses Require Storefronts](https://www.seroundtable.com/google-age-restricted-businesses-require-storefronts-42797.html) | Search Engine Roundtable | 190 | Local SEO | 2026-12-21 12:11 UTC |
-| [Commerce Audiences Policy Update - January 18](https://www.seroundtable.com/commerce-audiences-policy-update-42800.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-21 12:05 UTC |
+| [Google Business Profiles: Age-Restricted Businesses Require Storefronts](https://www.seroundtable.com/google-age-restricted-businesses-require-storefronts-42797.html) | Search Engine Roundtable | 170 | Local SEO | 2026-12-21 12:11 UTC |
+| [Commerce Audiences Policy Update - January 18](https://www.seroundtable.com/commerce-audiences-policy-update-42800.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-21 12:05 UTC |
 | [Find the top AI-cited sources in your market with Semrush [New feature]](https://www.semrush.com/blog/find-top-ai-cited-sources-in-your-market-sources-overview/) | Semrush Blog | 130 | AI Search | 2026-12-21 13:28 UTC |
 
 ## Notes for manual writing
