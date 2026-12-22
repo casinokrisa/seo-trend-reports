@@ -12,7 +12,7 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
-| [OpenAI Updates Ad Policy: Won't Show Ads For Sensitive Health, Legal, Or Financial Issues](https://www.seroundtable.com/openai-ad-policy-no-ads-sensitive-health-legal-or-financial-issues-42817.html) | Search Engine Roundtable | 210 | AI Search | 2026-12-21 22:40 UTC |
+| [OpenAI Updates Ad Policy: Won't Show Ads For Sensitive Health, Legal, Or Financial Issues](https://www.seroundtable.com/openai-ad-policy-no-ads-sensitive-health-legal-or-financial-issues-42817.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-21 22:40 UTC |
 | [Google Trends Now Works In Ask Advisor](https://www.seroundtable.com/google-trends-now-in-ask-advisor-42814.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-21 17:25 UTC |
 | [Google Search Santa Tracker Live For Christmas](https://www.seroundtable.com/google-santa-tracker-christmas-42812.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-21 15:42 UTC |
 | [Daily Search Forum Recap: December 21, 2026](https://www.seroundtable.com/recap-12-21-2026-42807.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-21 15:00 UTC |
