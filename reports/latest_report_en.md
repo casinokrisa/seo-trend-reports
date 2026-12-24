@@ -1,4 +1,4 @@
-# Reddit SEO Trend Report - 2026-12-23
+# Reddit SEO Trend Report - 2026-12-24
 
 ## Today's Trending Posts
 
@@ -28,13 +28,7 @@ Window: last 36 hours. Reddit is enriched with score/comments (best-effort).
 | [Google Search Console MCP Leaked](https://www.seroundtable.com/google-search-console-mcp-42834.html) | Search Engine Roundtable | 170 | GSC | 2026-12-22 18:40 UTC |
 | [Google Search Kwanzaa Decorations Are Live](https://www.seroundtable.com/google-kwanzaa-search-42824.html) | Search Engine Roundtable | 170 | General | 2026-12-22 16:20 UTC |
 | [Google Search &amp; AI Mode Christmas Snowflakes Animation](https://www.seroundtable.com/google-christmas-snow-flakes-42823.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-22 15:57 UTC |
-| [Google Christmas Celebration 2026 Doodle Logo](https://www.seroundtable.com/google-christmas-celebration-2026-doodle-42821.html) | Search Engine Roundtable | 170 | General | 2026-12-22 15:01 UTC |
-| [Daily Search Forum Recap: December 22, 2026](https://www.seroundtable.com/recap-12-22-2026-42820.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-22 15:00 UTC |
-| [Google Ads Bringing Negative Keyword Lists To PMax Pay-Per-Lead Goals](https://www.seroundtable.com/google-ads-pmax-pay-per-lead-goals-negative-keywords-42816.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-22 12:51 UTC |
-| [Examples Of Sites Getting Hit By Google Search Holiday Updates](https://www.seroundtable.com/google-search-holiday-update-hits-42813.html) | Search Engine Roundtable | 170 | General | 2026-12-22 12:41 UTC |
-| [WSJ: Google Is Testing New Ad Formats In AI Search Including AI-Answer Ads](https://www.seroundtable.com/google-new-ad-formats-in-ai-search-42818.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-22 12:31 UTC |
 | [Poisoned SERPs and Google's sign-in wall: An update on Google ranking data in Semrush](https://www.semrush.com/blog/poisoned-serps/) | Semrush Blog | 130 | General | 2026-12-23 11:10 UTC |
-| [AI Shopping: How AI Assistants Pick Products (and How to Get Yours Picked)](https://ahrefs.com/blog/ai-shopping/) | Ahrefs Blog | 120 | AI Search | 2026-12-22 12:40 UTC |
 
 ## Notes for manual writing
 
