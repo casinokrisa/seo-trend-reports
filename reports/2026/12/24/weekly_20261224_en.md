@@ -12,9 +12,9 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
-| [Daily Search Forum Recap: December 24, 2026](https://www.seroundtable.com/recap-12-24-2026-42846.html) | Search Engine Roundtable | 210 | AI Search | 2026-12-24 15:00 UTC |
-| [OpenAI On How ChatGPT Search Ranks Web Results With Personalization](https://www.seroundtable.com/openai-chatgpt-search-ranks-web-results-42844.html) | Search Engine Roundtable | 210 | AI Search | 2026-12-24 12:51 UTC |
-| [Google Ads Web Advertiser Console Now Supports Dark Mode](https://www.seroundtable.com/google-ads-dark-mode-42845.html) | Search Engine Roundtable | 210 | General | 2026-12-24 12:41 UTC |
+| [Daily Search Forum Recap: December 24, 2026](https://www.seroundtable.com/recap-12-24-2026-42846.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-24 15:00 UTC |
+| [OpenAI On How ChatGPT Search Ranks Web Results With Personalization](https://www.seroundtable.com/openai-chatgpt-search-ranks-web-results-42844.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-24 12:51 UTC |
+| [Google Ads Web Advertiser Console Now Supports Dark Mode](https://www.seroundtable.com/google-ads-dark-mode-42845.html) | Search Engine Roundtable | 190 | General | 2026-12-24 12:41 UTC |
 | [Bing Christmas Snow Globe On Home Page &amp; Search Results](https://www.seroundtable.com/bing-christmas-snow-globe-42848.html) | Search Engine Roundtable | 190 | General | 2026-12-24 12:36 UTC |
 | [Google Ads In AI Overviews With More Detailed Ad Descriptions](https://www.seroundtable.com/google-ai-overviews-detailed-ad-descriptions-42843.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-24 12:31 UTC |
 | [Google Business Profile Adds Faster Phone &amp; Email Verification](https://www.seroundtable.com/google-business-profile-faster-phone-email-verification-42839.html) | Search Engine Roundtable | 190 | Local SEO | 2026-12-24 12:21 UTC |

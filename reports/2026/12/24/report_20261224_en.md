@@ -18,9 +18,9 @@ Window: last 36 hours. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
-| [Daily Search Forum Recap: December 24, 2026](https://www.seroundtable.com/recap-12-24-2026-42846.html) | Search Engine Roundtable | 210 | AI Search | 2026-12-24 15:00 UTC |
-| [OpenAI On How ChatGPT Search Ranks Web Results With Personalization](https://www.seroundtable.com/openai-chatgpt-search-ranks-web-results-42844.html) | Search Engine Roundtable | 210 | AI Search | 2026-12-24 12:51 UTC |
-| [Google Ads Web Advertiser Console Now Supports Dark Mode](https://www.seroundtable.com/google-ads-dark-mode-42845.html) | Search Engine Roundtable | 210 | General | 2026-12-24 12:41 UTC |
+| [Daily Search Forum Recap: December 24, 2026](https://www.seroundtable.com/recap-12-24-2026-42846.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-24 15:00 UTC |
+| [OpenAI On How ChatGPT Search Ranks Web Results With Personalization](https://www.seroundtable.com/openai-chatgpt-search-ranks-web-results-42844.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-24 12:51 UTC |
+| [Google Ads Web Advertiser Console Now Supports Dark Mode](https://www.seroundtable.com/google-ads-dark-mode-42845.html) | Search Engine Roundtable | 190 | General | 2026-12-24 12:41 UTC |
 | [Bing Christmas Snow Globe On Home Page &amp; Search Results](https://www.seroundtable.com/bing-christmas-snow-globe-42848.html) | Search Engine Roundtable | 190 | General | 2026-12-24 12:36 UTC |
 | [Google Ads In AI Overviews With More Detailed Ad Descriptions](https://www.seroundtable.com/google-ai-overviews-detailed-ad-descriptions-42843.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-24 12:31 UTC |
 | [Google Business Profile Adds Faster Phone &amp; Email Verification](https://www.seroundtable.com/google-business-profile-faster-phone-email-verification-42839.html) | Search Engine Roundtable | 190 | Local SEO | 2026-12-24 12:21 UTC |
@@ -32,7 +32,6 @@ Window: last 36 hours. Reddit is enriched with score/comments (best-effort).
 | [Google Ads Expands AI Campaign Translation Tool Languages](https://www.seroundtable.com/google-ads-expands-ai-campaign-translation-42840.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-23 12:28 UTC |
 | [Google Ads: Canceled Accounts May Not Be Able To Be Reactivated](https://www.seroundtable.com/google-ads-canceled-accounts-may-not-be-able-to-be-reactivated-42815.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-23 12:21 UTC |
 | [Google Ads On How To Remove Google AI-Generated Assets](https://www.seroundtable.com/google-ads-removing-ai-generated-assets-42811.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-23 12:11 UTC |
-| [Poisoned SERPs and Google's sign-in wall: An update on Google ranking data in Semrush](https://www.semrush.com/blog/poisoned-serps/) | Semrush Blog | 110 | General | 2026-12-23 11:10 UTC |
 
 ## Notes for manual writing
 
