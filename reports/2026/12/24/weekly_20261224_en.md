@@ -27,15 +27,10 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 | [Google Ads Bringing Negative Keyword Lists To PMax Pay-Per-Lead Goals](https://www.seroundtable.com/google-ads-pmax-pay-per-lead-goals-negative-keywords-42816.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-22 12:51 UTC |
 | [Examples Of Sites Getting Hit By Google Search Holiday Updates](https://www.seroundtable.com/google-search-holiday-update-hits-42813.html) | Search Engine Roundtable | 170 | General | 2026-12-22 12:41 UTC |
 | [WSJ: Google Is Testing New Ad Formats In AI Search Including AI-Answer Ads](https://www.seroundtable.com/google-new-ad-formats-in-ai-search-42818.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-22 12:31 UTC |
-| [Poisoned SERPs and Google's sign-in wall: An update on Google ranking data in Semrush](https://www.semrush.com/blog/poisoned-serps/) | Semrush Blog | 130 | General | 2026-12-23 11:10 UTC |
 | [AI Shopping: How AI Assistants Pick Products (and How to Get Yours Picked)](https://ahrefs.com/blog/ai-shopping/) | Ahrefs Blog | 120 | AI Search | 2026-12-22 12:40 UTC |
+| [Poisoned SERPs and Google's sign-in wall: An update on Google ranking data in Semrush](https://www.semrush.com/blog/poisoned-serps/) | Semrush Blog | 110 | General | 2026-12-23 11:10 UTC |
 | [Find the top AI-cited sources in your market with Semrush [New feature]](https://www.semrush.com/blog/find-top-ai-cited-sources-in-your-market-sources-overview/) | Semrush Blog | 110 | AI Search | 2026-12-21 13:28 UTC |
 | [7 Ways to Reverse Engineer Any Company’s Marketing (Traffic Explorer Use Cases)](https://ahrefs.com/blog/traffic-explorer-use-cases/) | Ahrefs Blog | 105 | AI Search | 2026-12-17 12:05 UTC |
-| [Create an AI Brand Visibility Report [+ Template]](https://www.semrush.com/blog/create-ai-seo-search-marketing-report/) | Semrush Blog | 95 | AI Search | 2026-12-17 10:24 UTC |
-| [What is answer engine optimization (and how to do it)](https://www.semrush.com/blog/answer-engine-optimization/) | Semrush Blog | 95 | AI Search | 2026-12-17 09:59 UTC |
-| [LLM optimization (LLMO): Get AI to talk about your brand](https://www.semrush.com/blog/llm-optimization/) | Semrush Blog | 95 | AI Search | 2026-12-17 09:44 UTC |
-| [Why ChatGPT cites help docs (and how to make yours AI-ready)](https://www.semrush.com/blog/knowledge-base-ai-citations/) | Semrush Blog | 95 | AI Search | 2026-12-17 09:29 UTC |
-| [8 best AI SEO tools for 2027 (tested firsthand)](https://www.semrush.com/blog/best-ai-seo-tools/) | Semrush Blog | 95 | AI Search | 2026-12-17 09:10 UTC |
 
 ## Notes
 

@@ -25,10 +25,7 @@ Window: last 36 hours. Reddit is enriched with score/comments (best-effort).
 | [Google Ads Expands AI Campaign Translation Tool Languages](https://www.seroundtable.com/google-ads-expands-ai-campaign-translation-42840.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-23 12:28 UTC |
 | [Google Ads: Canceled Accounts May Not Be Able To Be Reactivated](https://www.seroundtable.com/google-ads-canceled-accounts-may-not-be-able-to-be-reactivated-42815.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-23 12:21 UTC |
 | [Google Ads On How To Remove Google AI-Generated Assets](https://www.seroundtable.com/google-ads-removing-ai-generated-assets-42811.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-23 12:11 UTC |
-| [Google Search Console MCP Leaked](https://www.seroundtable.com/google-search-console-mcp-42834.html) | Search Engine Roundtable | 170 | GSC | 2026-12-22 18:40 UTC |
-| [Google Search Kwanzaa Decorations Are Live](https://www.seroundtable.com/google-kwanzaa-search-42824.html) | Search Engine Roundtable | 170 | General | 2026-12-22 16:20 UTC |
-| [Google Search &amp; AI Mode Christmas Snowflakes Animation](https://www.seroundtable.com/google-christmas-snow-flakes-42823.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-22 15:57 UTC |
-| [Poisoned SERPs and Google's sign-in wall: An update on Google ranking data in Semrush](https://www.semrush.com/blog/poisoned-serps/) | Semrush Blog | 130 | General | 2026-12-23 11:10 UTC |
+| [Poisoned SERPs and Google's sign-in wall: An update on Google ranking data in Semrush](https://www.semrush.com/blog/poisoned-serps/) | Semrush Blog | 110 | General | 2026-12-23 11:10 UTC |
 
 ## Notes for manual writing
 
