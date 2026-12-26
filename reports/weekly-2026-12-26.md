@@ -12,8 +12,8 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
-| [Daily Search Forum Recap: December 25, 2026](https://www.seroundtable.com/recap-12-25-2026-42858.html) | Search Engine Roundtable | 190 | GSC | 2026-12-25 15:00 UTC |
-| [Search News Buzz Video Recap: Google's Broken Contract With The Web, AI Visibility Abuse, New AI Ad Formats &amp; Christmas Spirit Search Features](https://www.seroundtable.com/video-12-25-2026-42849.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-25 13:01 UTC |
+| [Daily Search Forum Recap: December 25, 2026](https://www.seroundtable.com/recap-12-25-2026-42858.html) | Search Engine Roundtable | 170 | GSC | 2026-12-25 15:00 UTC |
+| [Search News Buzz Video Recap: Google's Broken Contract With The Web, AI Visibility Abuse, New AI Ad Formats &amp; Christmas Spirit Search Features](https://www.seroundtable.com/video-12-25-2026-42849.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-25 13:01 UTC |
 | [Google's John Mueller Working On Christmas (2026 Edition)](https://www.seroundtable.com/google-john-mueller-working-on-christmas-42855.html) | Search Engine Roundtable | 170 | General | 2026-12-25 12:51 UTC |
 | [Google Asking If The Discover Feed Is Too Salesy](https://www.seroundtable.com/google-discover-feed-selling-survery-41387.html) | Search Engine Roundtable | 170 | General | 2026-12-25 12:41 UTC |
 | [Bing Tests Dotted Underlines In Search Snippets](https://www.seroundtable.com/bing-dotted-underlines-search-snippets-41635.html) | Search Engine Roundtable | 170 | General | 2026-12-25 12:31 UTC |
