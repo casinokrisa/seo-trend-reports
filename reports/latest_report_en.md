@@ -25,7 +25,6 @@ Window: last 36 hours. Reddit is enriched with score/comments (best-effort).
 | [Bing Tests Dotted Underlines In Search Snippets](https://www.seroundtable.com/bing-dotted-underlines-search-snippets-41635.html) | Search Engine Roundtable | 190 | General | 2026-12-25 12:31 UTC |
 | [Bing Home Page Continue Exploring Box With Previous Queries](https://www.seroundtable.com/bing-continue-exploring-42212.html) | Search Engine Roundtable | 190 | General | 2026-12-25 12:21 UTC |
 | [Bing Tests Underlined Search Descriptions](https://www.seroundtable.com/bing-testing-underlined-search-descriptions-41579.html) | Search Engine Roundtable | 190 | General | 2026-12-25 12:11 UTC |
-| [Google: The Search Console MCP To Be Taken Down](https://www.seroundtable.com/google-search-console-mcp-going-away-42854.html) | Search Engine Roundtable | 170 | GSC | 2026-12-24 22:43 UTC |
 
 ## Notes for manual writing
 
