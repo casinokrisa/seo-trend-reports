@@ -18,7 +18,7 @@ Window: last 36 hours. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
-| _No site items in window_ |  |  |  |  |
+| [Reports Of Spike In Google Business Profile Suspensions Over Christmas](https://www.seroundtable.com/reports-google-business-profile-suspensions-42863.html) | Search Engine Roundtable | 210 | Local SEO | 2026-12-27 18:24 UTC |
 
 ## Notes for manual writing
 

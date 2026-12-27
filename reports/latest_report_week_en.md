@@ -12,6 +12,7 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
+| [Reports Of Spike In Google Business Profile Suspensions Over Christmas](https://www.seroundtable.com/reports-google-business-profile-suspensions-42863.html) | Search Engine Roundtable | 210 | Local SEO | 2026-12-27 18:24 UTC |
 | [Daily Search Forum Recap: December 25, 2026](https://www.seroundtable.com/recap-12-25-2026-42858.html) | Search Engine Roundtable | 170 | GSC | 2026-12-25 15:00 UTC |
 | [Search News Buzz Video Recap: Google's Broken Contract With The Web, AI Visibility Abuse, New AI Ad Formats &amp; Christmas Spirit Search Features](https://www.seroundtable.com/video-12-25-2026-42849.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-25 13:01 UTC |
 | [Google's John Mueller Working On Christmas (2026 Edition)](https://www.seroundtable.com/google-john-mueller-working-on-christmas-42855.html) | Search Engine Roundtable | 170 | General | 2026-12-25 12:51 UTC |
@@ -26,7 +27,6 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 | [Bing Christmas Snow Globe On Home Page &amp; Search Results](https://www.seroundtable.com/bing-christmas-snow-globe-42848.html) | Search Engine Roundtable | 155 | General | 2026-12-24 12:36 UTC |
 | [Google Ads In AI Overviews With More Detailed Ad Descriptions](https://www.seroundtable.com/google-ai-overviews-detailed-ad-descriptions-42843.html) | Search Engine Roundtable | 155 | AI Search | 2026-12-24 12:31 UTC |
 | [Google Business Profile Adds Faster Phone &amp; Email Verification](https://www.seroundtable.com/google-business-profile-faster-phone-email-verification-42839.html) | Search Engine Roundtable | 155 | Local SEO | 2026-12-24 12:21 UTC |
-| [Google Merchant Center Image Size Update &amp; Automatic Image Update Guide](https://www.seroundtable.com/google-merchant-center-image-update-faq-42838.html) | Search Engine Roundtable | 155 | AI Search | 2026-12-24 12:11 UTC |
 | [AI Shopping: How AI Assistants Pick Products (and How to Get Yours Picked)](https://ahrefs.com/blog/ai-shopping/) | Ahrefs Blog | 105 | AI Search | 2026-12-22 12:40 UTC |
 | [Poisoned SERPs and Google's sign-in wall: An update on Google ranking data in Semrush](https://www.semrush.com/blog/poisoned-serps/) | Semrush Blog | 95 | General | 2026-12-23 11:10 UTC |
 | [Find the top AI-cited sources in your market with Semrush [New feature]](https://www.semrush.com/blog/find-top-ai-cited-sources-in-your-market-sources-overview/) | Semrush Blog | 95 | AI Search | 2026-12-21 13:28 UTC |
