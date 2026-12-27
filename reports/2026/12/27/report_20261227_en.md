@@ -18,7 +18,7 @@ Window: last 36 hours. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
-| [Daily Search Forum Recap: December 25, 2026](https://www.seroundtable.com/recap-12-25-2026-42858.html) | Search Engine Roundtable | 170 | GSC | 2026-12-25 15:00 UTC |
+| _No site items in window_ |  |  |  |  |
 
 ## Notes for manual writing
 
