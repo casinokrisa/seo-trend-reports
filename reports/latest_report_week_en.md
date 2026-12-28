@@ -1,4 +1,4 @@
-# SEO Weekly Trend Report - 2026-12-27
+# SEO Weekly Trend Report - 2026-12-28
 
 ## Weekly trending posts
 
@@ -12,7 +12,7 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
-| [Reports Of Spike In Google Business Profile Suspensions Over Christmas](https://www.seroundtable.com/reports-google-business-profile-suspensions-42863.html) | Search Engine Roundtable | 210 | Local SEO | 2026-12-27 18:24 UTC |
+| [Reports Of Spike In Google Business Profile Suspensions Over Christmas](https://www.seroundtable.com/reports-google-business-profile-suspensions-42863.html) | Search Engine Roundtable | 190 | Local SEO | 2026-12-27 18:24 UTC |
 | [Daily Search Forum Recap: December 25, 2026](https://www.seroundtable.com/recap-12-25-2026-42858.html) | Search Engine Roundtable | 170 | GSC | 2026-12-25 15:00 UTC |
 | [Search News Buzz Video Recap: Google's Broken Contract With The Web, AI Visibility Abuse, New AI Ad Formats &amp; Christmas Spirit Search Features](https://www.seroundtable.com/video-12-25-2026-42849.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-25 13:01 UTC |
 | [Google's John Mueller Working On Christmas (2026 Edition)](https://www.seroundtable.com/google-john-mueller-working-on-christmas-42855.html) | Search Engine Roundtable | 170 | General | 2026-12-25 12:51 UTC |
@@ -20,7 +20,7 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 | [Bing Tests Dotted Underlines In Search Snippets](https://www.seroundtable.com/bing-dotted-underlines-search-snippets-41635.html) | Search Engine Roundtable | 170 | General | 2026-12-25 12:31 UTC |
 | [Bing Home Page Continue Exploring Box With Previous Queries](https://www.seroundtable.com/bing-continue-exploring-42212.html) | Search Engine Roundtable | 170 | General | 2026-12-25 12:21 UTC |
 | [Bing Tests Underlined Search Descriptions](https://www.seroundtable.com/bing-testing-underlined-search-descriptions-41579.html) | Search Engine Roundtable | 170 | General | 2026-12-25 12:11 UTC |
-| [Google: The Search Console MCP To Be Taken Down](https://www.seroundtable.com/google-search-console-mcp-going-away-42854.html) | Search Engine Roundtable | 170 | GSC | 2026-12-24 22:43 UTC |
+| [Google: The Search Console MCP To Be Taken Down](https://www.seroundtable.com/google-search-console-mcp-going-away-42854.html) | Search Engine Roundtable | 155 | GSC | 2026-12-24 22:43 UTC |
 | [Daily Search Forum Recap: December 24, 2026](https://www.seroundtable.com/recap-12-24-2026-42846.html) | Search Engine Roundtable | 155 | AI Search | 2026-12-24 15:00 UTC |
 | [OpenAI On How ChatGPT Search Ranks Web Results With Personalization](https://www.seroundtable.com/openai-chatgpt-search-ranks-web-results-42844.html) | Search Engine Roundtable | 155 | AI Search | 2026-12-24 12:51 UTC |
 | [Google Ads Web Advertiser Console Now Supports Dark Mode](https://www.seroundtable.com/google-ads-dark-mode-42845.html) | Search Engine Roundtable | 155 | General | 2026-12-24 12:41 UTC |
