@@ -1,4 +1,4 @@
-# SEO Weekly Trend Report - 2026-12-28
+# SEO Weekly Trend Report - 2026-12-29
 
 ## Weekly trending posts
 
@@ -12,7 +12,8 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
-| [Daily Search Forum Recap: December 28, 2026](https://www.seroundtable.com/recap-12-28-2026-42866.html) | Search Engine Roundtable | 210 | AI Search | 2026-12-28 15:00 UTC |
+| [LinkedIn Company Page Rankings Hit In Google Search](https://www.seroundtable.com/linkedin-company-pages-hit-google-42868.html) | Search Engine Roundtable | 210 | Links | 2026-12-28 23:50 UTC |
+| [Daily Search Forum Recap: December 28, 2026](https://www.seroundtable.com/recap-12-28-2026-42866.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-28 15:00 UTC |
 | [Google Algorithm Updates 2026 Infographic](https://www.seroundtable.com/google-2026-algorithm-updates-infographic-42801.html) | Search Engine Roundtable | 190 | General | 2026-12-28 12:51 UTC |
 | [Google: Tools Are A Great Way To Get Ahead Of The Affiliate-Content-Problem](https://www.seroundtable.com/tools-affiliate-content-problem-42856.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-28 12:41 UTC |
 | [Google Ads Goat Slips Unicode Into Ad Headline](https://www.seroundtable.com/google-ads-unicode-42857.html) | Search Engine Roundtable | 190 | General | 2026-12-28 12:31 UTC |
@@ -26,7 +27,6 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 | [Google Asking If The Discover Feed Is Too Salesy](https://www.seroundtable.com/google-discover-feed-selling-survery-41387.html) | Search Engine Roundtable | 155 | General | 2026-12-25 12:41 UTC |
 | [Bing Tests Dotted Underlines In Search Snippets](https://www.seroundtable.com/bing-dotted-underlines-search-snippets-41635.html) | Search Engine Roundtable | 155 | General | 2026-12-25 12:31 UTC |
 | [Bing Home Page Continue Exploring Box With Previous Queries](https://www.seroundtable.com/bing-continue-exploring-42212.html) | Search Engine Roundtable | 155 | General | 2026-12-25 12:21 UTC |
-| [Bing Tests Underlined Search Descriptions](https://www.seroundtable.com/bing-testing-underlined-search-descriptions-41579.html) | Search Engine Roundtable | 155 | General | 2026-12-25 12:11 UTC |
 | [How to get your brand into LLM training data with digital PR](https://www.semrush.com/blog/get-your-brand-into-llm-training-data/) | Semrush Blog | 130 | Indexing | 2026-12-28 12:43 UTC |
 | [How to get cited in Gemini: 5 actionable steps](https://www.semrush.com/blog/how-to-get-cited-in-gemini/) | Semrush Blog | 130 | AI Search | 2026-12-28 12:34 UTC |
 | [Holiday ecommerce SEO for AI search: Get on AI's gift list](https://www.semrush.com/blog/holiday-ecommerce-seo-for-ai-search/) | Semrush Blog | 130 | AI Search | 2026-12-28 12:22 UTC |
