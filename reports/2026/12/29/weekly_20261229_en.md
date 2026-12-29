@@ -12,7 +12,8 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
-| [LinkedIn Company Page Rankings Hit In Google Search](https://www.seroundtable.com/linkedin-company-pages-hit-google-42868.html) | Search Engine Roundtable | 210 | Links | 2026-12-28 23:50 UTC |
+| [Thank you, 2026! (With extra confetti and rubber chickens!)](https://developers.google.com/search/blog/2026/12/thank-you-2026) | Google Search Central Blog | 230 | General | 2026-12-29 00:00 UTC |
+| [LinkedIn Company Page Rankings Hit In Google Search](https://www.seroundtable.com/linkedin-company-pages-hit-google-42868.html) | Search Engine Roundtable | 190 | Links | 2026-12-28 23:50 UTC |
 | [Daily Search Forum Recap: December 28, 2026](https://www.seroundtable.com/recap-12-28-2026-42866.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-28 15:00 UTC |
 | [Google Algorithm Updates 2026 Infographic](https://www.seroundtable.com/google-2026-algorithm-updates-infographic-42801.html) | Search Engine Roundtable | 190 | General | 2026-12-28 12:51 UTC |
 | [Google: Tools Are A Great Way To Get Ahead Of The Affiliate-Content-Problem](https://www.seroundtable.com/tools-affiliate-content-problem-42856.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-28 12:41 UTC |
