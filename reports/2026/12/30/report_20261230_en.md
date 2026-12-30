@@ -27,14 +27,8 @@ Window: last 36 hours. Reddit is enriched with score/comments (best-effort).
 | [Google Shopping Ads Carousel In EU With Participating Sites](https://www.seroundtable.com/google-shopping-participating-sites-42850.html) | Search Engine Roundtable | 190 | General | 2026-12-29 12:21 UTC |
 | [Google Ads Not A Government Website Sponsored Result Label](https://www.seroundtable.com/google-ads-not-a-government-website-label-42865.html) | Search Engine Roundtable | 190 | General | 2026-12-29 12:11 UTC |
 | [LinkedIn Company Page Rankings Hit In Google Search](https://www.seroundtable.com/linkedin-company-pages-hit-google-42868.html) | Search Engine Roundtable | 170 | Links | 2026-12-28 23:50 UTC |
-| [Daily Search Forum Recap: December 28, 2026](https://www.seroundtable.com/recap-12-28-2026-42866.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-28 15:00 UTC |
-| [Google Algorithm Updates 2026 Infographic](https://www.seroundtable.com/google-2026-algorithm-updates-infographic-42801.html) | Search Engine Roundtable | 170 | General | 2026-12-28 12:51 UTC |
-| [Google: Tools Are A Great Way To Get Ahead Of The Affiliate-Content-Problem](https://www.seroundtable.com/tools-affiliate-content-problem-42856.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-28 12:41 UTC |
-| [Google Ads Goat Slips Unicode Into Ad Headline](https://www.seroundtable.com/google-ads-unicode-42857.html) | Search Engine Roundtable | 170 | General | 2026-12-28 12:31 UTC |
-| [SEO for vibe-coded websites: 9 tips &amp; best practices](https://www.semrush.com/blog/seo-for-vibe-coded-websites/) | Semrush Blog | 150 | AI Search | 2026-12-29 19:14 UTC |
+| [SEO for vibe-coded websites: 9 tips &amp; best practices](https://www.semrush.com/blog/seo-for-vibe-coded-websites/) | Semrush Blog | 130 | AI Search | 2026-12-29 19:14 UTC |
 | [How AI describes your pricing (and a 5-step audit)](https://www.semrush.com/blog/how-ai-describes-your-pricing/) | Semrush Blog | 130 | AI Search | 2026-12-29 10:58 UTC |
-| [How to get your brand into LLM training data with digital PR](https://www.semrush.com/blog/get-your-brand-into-llm-training-data/) | Semrush Blog | 110 | Indexing | 2026-12-28 12:43 UTC |
-| [How to get cited in Gemini: 5 actionable steps](https://www.semrush.com/blog/how-to-get-cited-in-gemini/) | Semrush Blog | 110 | AI Search | 2026-12-28 12:34 UTC |
 
 ## Notes for manual writing
 
