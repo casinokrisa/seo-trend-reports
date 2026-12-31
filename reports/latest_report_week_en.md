@@ -1,4 +1,4 @@
-# SEO Weekly Trend Report - 2026-12-30
+# SEO Weekly Trend Report - 2026-12-31
 
 ## Weekly trending posts
 
@@ -12,6 +12,8 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
+| [Google Ads To Pause Restricted Ads Accounts Without Certification](https://www.seroundtable.com/google-ads-pause-without-cert-42879.html) | Search Engine Roundtable | 210 | AI Search | 2026-12-30 22:27 UTC |
+| [Google New Year's Eve 2026 Doodle Is Live](https://www.seroundtable.com/google-new-years-eve-2026-doodle-42878.html) | Search Engine Roundtable | 210 | General | 2026-12-30 22:15 UTC |
 | [Thank you, 2026! (With extra confetti and rubber chickens!)](https://developers.google.com/search/blog/2026/12/thank-you-2026) | Google Search Central Blog | 210 | General | 2026-12-29 00:00 UTC |
 | [Daily Search Forum Recap: December 30, 2026](https://www.seroundtable.com/recap-12-30-2026-42872.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-30 15:00 UTC |
 | [Google Ads AI-Qualified Call Leads In The Wild](https://www.seroundtable.com/google-ads-ai-qualified-call-leads-42870.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-30 12:51 UTC |
@@ -26,8 +28,6 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 | [Google AI Mode Tests Location Tags On Product Images](https://www.seroundtable.com/google-ai-mode-location-tags-on-product-images-42799.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-29 12:41 UTC |
 | [Google Ads Lead Form Assets Adds Minimum Spend Requirements &amp; More](https://www.seroundtable.com/google-ads-lead-form-assets-doc-42802.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-29 12:31 UTC |
 | [Google Shopping Ads Carousel In EU With Participating Sites](https://www.seroundtable.com/google-shopping-participating-sites-42850.html) | Search Engine Roundtable | 170 | General | 2026-12-29 12:21 UTC |
-| [Google Ads Not A Government Website Sponsored Result Label](https://www.seroundtable.com/google-ads-not-a-government-website-label-42865.html) | Search Engine Roundtable | 170 | General | 2026-12-29 12:11 UTC |
-| [LinkedIn Company Page Rankings Hit In Google Search](https://www.seroundtable.com/linkedin-company-pages-hit-google-42868.html) | Search Engine Roundtable | 170 | Links | 2026-12-28 23:50 UTC |
 | [SEO for vibe-coded websites: 9 tips &amp; best practices](https://www.semrush.com/blog/seo-for-vibe-coded-websites/) | Semrush Blog | 110 | AI Search | 2026-12-29 19:14 UTC |
 | [How AI describes your pricing (and a 5-step audit)](https://www.semrush.com/blog/how-ai-describes-your-pricing/) | Semrush Blog | 110 | AI Search | 2026-12-29 10:58 UTC |
 | [How to get your brand into LLM training data with digital PR](https://www.semrush.com/blog/get-your-brand-into-llm-training-data/) | Semrush Blog | 110 | Indexing | 2026-12-28 12:43 UTC |

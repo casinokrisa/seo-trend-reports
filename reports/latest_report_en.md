@@ -1,4 +1,4 @@
-# Reddit SEO Trend Report - 2026-12-30
+# Reddit SEO Trend Report - 2026-12-31
 
 ## Today's Trending Posts
 
@@ -18,6 +18,8 @@ Window: last 36 hours. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
+| [Google Ads To Pause Restricted Ads Accounts Without Certification](https://www.seroundtable.com/google-ads-pause-without-cert-42879.html) | Search Engine Roundtable | 210 | AI Search | 2026-12-30 22:27 UTC |
+| [Google New Year's Eve 2026 Doodle Is Live](https://www.seroundtable.com/google-new-years-eve-2026-doodle-42878.html) | Search Engine Roundtable | 210 | General | 2026-12-30 22:15 UTC |
 | [Daily Search Forum Recap: December 30, 2026](https://www.seroundtable.com/recap-12-30-2026-42872.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-30 15:00 UTC |
 | [Google Ads AI-Qualified Call Leads In The Wild](https://www.seroundtable.com/google-ads-ai-qualified-call-leads-42870.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-30 12:51 UTC |
 | [PSA: Gemini Was Able To Connect To Google Ads For Months](https://www.seroundtable.com/gemini-connect-to-google-ads-42864.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-30 12:41 UTC |
@@ -27,13 +29,7 @@ Window: last 36 hours. Reddit is enriched with score/comments (best-effort).
 | [LaBonne's Markets: How About Them Apples](https://www.seroundtable.com/apples-labonnes-markets-google-seo-42859.html) | Search Engine Roundtable | 190 | General | 2026-12-30 12:11 UTC |
 | [Google: A Lot Of Weird / Questionable Stuff Is Hosted On Github Domain](https://www.seroundtable.com/google-weird-questionable-github-42871.html) | Search Engine Roundtable | 170 | Indexing | 2026-12-29 18:03 UTC |
 | [Daily Search Forum Recap: December 29, 2026](https://www.seroundtable.com/recap-12-29-2026-42869.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-29 15:00 UTC |
-| [Google Publisher Center Updates To Pricing &amp; Access, Paywall &amp; Contributions &amp; CTAs](https://www.seroundtable.com/google-publisher-center-updates-42847.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-29 12:51 UTC |
-| [Google AI Mode Tests Location Tags On Product Images](https://www.seroundtable.com/google-ai-mode-location-tags-on-product-images-42799.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-29 12:41 UTC |
-| [Google Ads Lead Form Assets Adds Minimum Spend Requirements &amp; More](https://www.seroundtable.com/google-ads-lead-form-assets-doc-42802.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-29 12:31 UTC |
-| [Google Shopping Ads Carousel In EU With Participating Sites](https://www.seroundtable.com/google-shopping-participating-sites-42850.html) | Search Engine Roundtable | 170 | General | 2026-12-29 12:21 UTC |
-| [Google Ads Not A Government Website Sponsored Result Label](https://www.seroundtable.com/google-ads-not-a-government-website-label-42865.html) | Search Engine Roundtable | 170 | General | 2026-12-29 12:11 UTC |
 | [SEO for vibe-coded websites: 9 tips &amp; best practices](https://www.semrush.com/blog/seo-for-vibe-coded-websites/) | Semrush Blog | 110 | AI Search | 2026-12-29 19:14 UTC |
-| [How AI describes your pricing (and a 5-step audit)](https://www.semrush.com/blog/how-ai-describes-your-pricing/) | Semrush Blog | 110 | AI Search | 2026-12-29 10:58 UTC |
 
 ## Notes for manual writing
 
