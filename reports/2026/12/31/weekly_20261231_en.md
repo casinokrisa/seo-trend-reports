@@ -12,9 +12,9 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
-| [Google Ads To Pause Restricted Ads Accounts Without Certification](https://www.seroundtable.com/google-ads-pause-without-cert-42879.html) | Search Engine Roundtable | 210 | AI Search | 2026-12-30 22:27 UTC |
-| [Google New Year's Eve 2026 Doodle Is Live](https://www.seroundtable.com/google-new-years-eve-2026-doodle-42878.html) | Search Engine Roundtable | 210 | General | 2026-12-30 22:15 UTC |
 | [Thank you, 2026! (With extra confetti and rubber chickens!)](https://developers.google.com/search/blog/2026/12/thank-you-2026) | Google Search Central Blog | 210 | General | 2026-12-29 00:00 UTC |
+| [Google Ads To Pause Restricted Ads Accounts Without Certification](https://www.seroundtable.com/google-ads-pause-without-cert-42879.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-30 22:27 UTC |
+| [Google New Year's Eve 2026 Doodle Is Live](https://www.seroundtable.com/google-new-years-eve-2026-doodle-42878.html) | Search Engine Roundtable | 190 | General | 2026-12-30 22:15 UTC |
 | [Daily Search Forum Recap: December 30, 2026](https://www.seroundtable.com/recap-12-30-2026-42872.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-30 15:00 UTC |
 | [Google Ads AI-Qualified Call Leads In The Wild](https://www.seroundtable.com/google-ads-ai-qualified-call-leads-42870.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-30 12:51 UTC |
 | [PSA: Gemini Was Able To Connect To Google Ads For Months](https://www.seroundtable.com/gemini-connect-to-google-ads-42864.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-30 12:41 UTC |
