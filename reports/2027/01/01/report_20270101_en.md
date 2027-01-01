@@ -18,7 +18,7 @@ Window: last 36 hours. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
-| [Google New Year's Day 2027 Doodle](https://www.seroundtable.com/new-years-day-2027-google-logo-42881.html) | Search Engine Roundtable | 210 | General | 2026-12-31 19:02 UTC |
+| [Google New Year's Day 2027 Doodle](https://www.seroundtable.com/new-years-day-2027-google-logo-42881.html) | Search Engine Roundtable | 190 | General | 2026-12-31 19:02 UTC |
 | [Daily Search Forum Recap: December 31, 2026](https://www.seroundtable.com/recap-12-31-2026-42880.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-31 15:00 UTC |
 | [Google's John Mueller On Removing AI Content From Your Web Site](https://www.seroundtable.com/google-ai-content-removal-42875.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-31 12:51 UTC |
 | [OpenAI Now Prohibits Instagram URLs For ChatGPT Ads](https://www.seroundtable.com/openai-prohibits-instagram-urls-chatgpt-ads-42876.html) | Search Engine Roundtable | 190 | Links | 2026-12-31 12:41 UTC |
@@ -28,11 +28,6 @@ Window: last 36 hours. Reddit is enriched with score/comments (best-effort).
 | [Most Commented Search Engine Roundtable Articles - 2026 Edition](https://www.seroundtable.com/most-commented-articles-2026-42851.html) | Search Engine Roundtable | 190 | General | 2026-12-31 12:11 UTC |
 | [Google Ads To Pause Restricted Ads Accounts Without Certification](https://www.seroundtable.com/google-ads-pause-without-cert-42879.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-30 22:27 UTC |
 | [Google New Year's Eve 2026 Doodle Is Live](https://www.seroundtable.com/google-new-years-eve-2026-doodle-42878.html) | Search Engine Roundtable | 170 | General | 2026-12-30 22:15 UTC |
-| [Daily Search Forum Recap: December 30, 2026](https://www.seroundtable.com/recap-12-30-2026-42872.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-30 15:00 UTC |
-| [Google Ads AI-Qualified Call Leads In The Wild](https://www.seroundtable.com/google-ads-ai-qualified-call-leads-42870.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-30 12:51 UTC |
-| [PSA: Gemini Was Able To Connect To Google Ads For Months](https://www.seroundtable.com/gemini-connect-to-google-ads-42864.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-30 12:41 UTC |
-| [Google On Reverting A Site Move A Year Later: It's With Risk](https://www.seroundtable.com/google-reverting-site-move-42862.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-30 12:31 UTC |
-| [You Update Your Business Name In ChatGPT Once Every 60 Days](https://www.seroundtable.com/chatgpt-business-name-60-days-42803.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-30 12:21 UTC |
 
 ## Notes for manual writing
 

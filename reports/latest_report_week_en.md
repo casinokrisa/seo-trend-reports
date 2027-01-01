@@ -12,8 +12,8 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
-| [Google New Year's Day 2027 Doodle](https://www.seroundtable.com/new-years-day-2027-google-logo-42881.html) | Search Engine Roundtable | 210 | General | 2026-12-31 19:02 UTC |
 | [Thank you, 2026! (With extra confetti and rubber chickens!)](https://developers.google.com/search/blog/2026/12/thank-you-2026) | Google Search Central Blog | 195 | General | 2026-12-29 00:00 UTC |
+| [Google New Year's Day 2027 Doodle](https://www.seroundtable.com/new-years-day-2027-google-logo-42881.html) | Search Engine Roundtable | 190 | General | 2026-12-31 19:02 UTC |
 | [Daily Search Forum Recap: December 31, 2026](https://www.seroundtable.com/recap-12-31-2026-42880.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-31 15:00 UTC |
 | [Google's John Mueller On Removing AI Content From Your Web Site](https://www.seroundtable.com/google-ai-content-removal-42875.html) | Search Engine Roundtable | 190 | AI Search | 2026-12-31 12:51 UTC |
 | [OpenAI Now Prohibits Instagram URLs For ChatGPT Ads](https://www.seroundtable.com/openai-prohibits-instagram-urls-chatgpt-ads-42876.html) | Search Engine Roundtable | 190 | Links | 2026-12-31 12:41 UTC |
