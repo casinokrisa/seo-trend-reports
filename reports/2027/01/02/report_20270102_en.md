@@ -18,7 +18,7 @@ Window: last 36 hours. Reddit is enriched with score/comments (best-effort).
 
 | Title | Source | Score | Category | Posted |
 |---|---|---:|---|---:|
-| [Search News Buzz Video Recap: New Year Edition: Tools For SEO, AI Content Removal, LinkedIn Hit, SEO, PPC, Google, ChatGPT &amp; More](https://www.seroundtable.com/video-01-01-2027-42882.html) | Search Engine Roundtable | 190 | Links | 2027-01-01 13:01 UTC |
+| [Search News Buzz Video Recap: New Year Edition: Tools For SEO, AI Content Removal, LinkedIn Hit, SEO, PPC, Google, ChatGPT &amp; More](https://www.seroundtable.com/video-01-01-2027-42882.html) | Search Engine Roundtable | 170 | Links | 2027-01-01 13:01 UTC |
 | [Google's John Mueller Working On New Year's Day 2027, Again](https://www.seroundtable.com/google-john-mueller-new-years-day-42883.html) | Search Engine Roundtable | 170 | AI Search | 2027-01-01 11:35 UTC |
 
 ## Notes for manual writing
