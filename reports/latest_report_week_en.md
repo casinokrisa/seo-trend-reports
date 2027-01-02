@@ -1,4 +1,4 @@
-# SEO Weekly Trend Report - 2027-01-01
+# SEO Weekly Trend Report - 2027-01-02
 
 ## Weekly trending posts
 
