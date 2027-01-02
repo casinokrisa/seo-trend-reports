@@ -14,7 +14,7 @@ Window: last 7 days. Reddit is enriched with score/comments (best-effort).
 |---|---|---:|---|---:|
 | [Thank you, 2026! (With extra confetti and rubber chickens!)](https://developers.google.com/search/blog/2026/12/thank-you-2026) | Google Search Central Blog | 195 | General | 2026-12-29 00:00 UTC |
 | [Search News Buzz Video Recap: New Year Edition: Tools For SEO, AI Content Removal, LinkedIn Hit, SEO, PPC, Google, ChatGPT &amp; More](https://www.seroundtable.com/video-01-01-2027-42882.html) | Search Engine Roundtable | 190 | Links | 2027-01-01 13:01 UTC |
-| [Google's John Mueller Working On New Year's Day 2027, Again](https://www.seroundtable.com/google-john-mueller-new-years-day-42883.html) | Search Engine Roundtable | 190 | AI Search | 2027-01-01 11:35 UTC |
+| [Google's John Mueller Working On New Year's Day 2027, Again](https://www.seroundtable.com/google-john-mueller-new-years-day-42883.html) | Search Engine Roundtable | 170 | AI Search | 2027-01-01 11:35 UTC |
 | [Google New Year's Day 2027 Doodle](https://www.seroundtable.com/new-years-day-2027-google-logo-42881.html) | Search Engine Roundtable | 170 | General | 2026-12-31 19:02 UTC |
 | [Daily Search Forum Recap: December 31, 2026](https://www.seroundtable.com/recap-12-31-2026-42880.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-31 15:00 UTC |
 | [Google's John Mueller On Removing AI Content From Your Web Site](https://www.seroundtable.com/google-ai-content-removal-42875.html) | Search Engine Roundtable | 170 | AI Search | 2026-12-31 12:51 UTC |
